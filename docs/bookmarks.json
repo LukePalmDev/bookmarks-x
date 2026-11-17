@@ -27,6 +27,33 @@
     "status": "analyzed"
   },
   {
+    "id": "2122351489104609554",
+    "title": "Okara MCP: collega Claude, Cursor o Codex per analizzare e pubblicare contenuti sui social",
+    "author": "Okara (@askOkara)",
+    "screen_name": "askOkara",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Okara lancia un server MCP che permette di collegare client AI come Claude, Cursor, Codex o qualsiasi LLM compatibile per individuare lacune nei contenuti, correggere problemi e pubblicare post sui social. L'obiettivo dichiarato è aumentare traffico e ricavi.",
+    "points": [
+      "Integrazione tramite MCP: compatibile con Claude, Cursor, Codex e qualsiasi LLM che supporti il protocollo",
+      "Individua gap e problemi nei contenuti esistenti (analisi di tipo SEO/contenuti)",
+      "Pubblica i post direttamente su più canali social dall'interno dell'assistente AI",
+      "Pensato per crescita di traffico e ricavi, trasformando l'LLM in un agente di marketing operativo"
+    ],
+    "use_case": "Utile a founder, indie maker e team marketing che vogliono gestire analisi dei contenuti e distribuzione social direttamente dal proprio assistente AI, senza passare da più dashboard.",
+    "tags": [
+      "#mcp",
+      "#okara",
+      "#marketing",
+      "#claude",
+      "#automazione"
+    ],
+    "url": "https://x.com/askOkara/status/2122351489104609554",
+    "date": "16 Nov 2026",
+    "timestamp": 1794843001,
+    "text": "Today, we're introducing Okara MCP.\n\nConnect it to Claude, Cursor, Codex, or any LLM, and it finds gaps, fixes issues, and publishes your posts across socials to help you grow traffic and revenue.\n\nTry it now at https://t.co/dOxxjfqKy1 https://t.co/AzxsJnCXBg",
+    "status": "analyzed"
+  },
+  {
     "id": "2120552706423366073",
     "title": "L'economia B2A: le aziende devono ora conquistare gli agenti AI come nuovi clienti",
     "author": "Justine Moore (@venturetwins)",
