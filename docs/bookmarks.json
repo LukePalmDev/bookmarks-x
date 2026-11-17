@@ -1,5 +1,32 @@
 [
   {
+    "id": "2122420182815592736",
+    "title": "Nasiko: runtime open per governare agenti AI, token e permessi",
+    "author": "Nasiko (@nasikolabs)",
+    "screen_name": "nasikolabs",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Nasiko è una piattaforma \"Open Runtime\" per gestire flotte di agenti AI da un unico punto: visibilità su ogni agente, routing verso il modello più adatto tramite un agent gateway e controllo di permessi e budget. Dichiara di ridurre la spesa in token fino al 50%.",
+    "points": [
+      "Visibilità centralizzata su tutti gli agenti in esecuzione, con focus sul monitoraggio della spesa di token (approccio 'TokenOps').",
+      "Agent gateway che instrada le richieste al modello più adatto per ridurre i costi (riduzione dichiarata fino al 50%).",
+      "Governance degli accessi: permessi sugli strumenti e budget configurabili per singolo agente e per team.",
+      "Installazione con un solo comando, mantenendo invariato il workflow esistente; prima fase sui token, poi sul controllo delle azioni degli agenti."
+    ],
+    "use_case": "Utile a team e aziende che eseguono più agenti AI in produzione e vogliono controllare costi, accessi ai tool e scelta dei modelli senza riscrivere i propri flussi di lavoro.",
+    "tags": [
+      "#agenti",
+      "#tokenops",
+      "#openruntime",
+      "#governance",
+      "#ai"
+    ],
+    "url": "https://x.com/nasikolabs/status/2122420182815592736",
+    "date": "16 Nov 2026",
+    "timestamp": 1794859378,
+    "text": "Nasiko - Open Runtime platform for managing AI agents.\nSee every agent. Cut token spend by up to 50%. Route to the right model with the agent gateway. Govern tool access. Set permissions and budgets per agent, per team. One command. Same workflow.\nOpen Runtime for agents starts now. First, every token. Next, every action!\nStart Free: https://t.co/ngMSk2TQ6R \n\n#ai #tokenops #openruntime #agents",
+    "status": "analyzed"
+  },
+  {
     "id": "2120552706423366073",
     "title": "L'economia B2A: le aziende devono ora conquistare gli agenti AI come nuovi clienti",
     "author": "Justine Moore (@venturetwins)",
