@@ -1,5 +1,167 @@
 [
   {
+    "id": "2127618085117194743",
+    "title": "Mappa degli strumenti AI per architetti e designer, dal brainstorming all'automazione",
+    "author": "Michael Anderson (@NelySb)",
+    "screen_name": "NelySb",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Elenco organizzato in sei fasi del flusso di lavoro (ricerca, pianificazione, rendering, modellazione, automazione, dati) con strumenti AI per architettura e interior design. Propone tre livelli di maturità (principiante, professionista, esperto) per orientarsi nell'adozione, ma resta una lista di nomi senza confronti o istruzioni pratiche.",
+    "points": [
+      "Ricerca e ideazione: ChatGPT, Claude, Gemini e Perplexity; organizzazione con Notion, NotebookLM, Airtable e Miro",
+      "Visualizzazione e modellazione: ZION, Midjourney, Magnific, D5 Render, Veras, Enscape e ComfyUI, più Taqtic per la modellazione AI",
+      "Automazione e sviluppo: Claude Code, Cursor, n8n e Make, con Supabase come backend e Revit/SketchUp/Rhino per il 3D professionale",
+      "Percorso a tre livelli: principiante (esplorare strumenti), professionista (visualizzazione e modellazione avanzata), esperto (agenti e workflow automatizzati)"
+    ],
+    "use_case": "Utile ad architetti, interior designer e creativi che cercano un punto di partenza per scoprire quali strumenti AI inserire nelle varie fasi del loro flusso di lavoro, da approfondire poi singolarmente.",
+    "tags": [
+      "#architettura",
+      "#interiordesign",
+      "#strumentiai",
+      "#rendering",
+      "#automazione"
+    ],
+    "url": "https://x.com/NelySb/status/2127618085117194743",
+    "date": "1 Dic 2026",
+    "timestamp": 1796098655,
+    "text": "🚀 THE FUTURE OF ARCHITECTURE IS NO LONGER JUST ABOUT DESIGN — IT’S ABOUT WHAT AI CAN MAKE POSSIBLE! 🤖🏗️\n\nWhat if you could turn a simple idea into a breathtaking architectural masterpiece, create realistic interior designs, generate stunning 3D visuals, and automate complex projects — all with the power of AI?\n\nSounds incredible? It’s already happening!\n\nAI is transforming how architects, interior designers, and creative professionals imagine, design, and build the future.\n\nHere are some powerful AI tools that can completely transform your design workflow:\n\n🧠 01. RESEARCH & IDEATION\n• ChatGPT – Ideas, research & creative assistance\n• Claude – Deep reasoning & project analysis\n• Gemini – Multimodal research\n• Perplexity – Real-time search & references\n\n📋 02. ORGANIZATION & PLANNING\n• Notion – Project organization\n• NotebookLM – Research & knowledge management\n• Airtable – Project & client management\n• Miro – Mind maps & collaboration\n\n🎨 03. VISUALIZATION & RENDERING\n• ZION – AI rendering inside your software\n• Midjourney – Creative concepts & moodboards\n• Magnific – Ultra-realistic image enhancement\n• D5 Render – Real-time rendering & animation\n\n🏡 04. MODELING & DESIGN\n• Taqtic – AI-powered modeling\n• Veras – Real-time AI visualization\n• Enscape + AI – Enhanced architectural rendering\n• ComfyUI – Advanced image generation\n\n⚙️ 05. AUTOMATION & DEVELOPMENT\n• Claude Code – AI agents & automation\n• Cursor – AI-powered development\n• n8n – Workflow automation\n• Make – Advanced integrations\n\n📊 06. DATA & INTEGRATION\n• Krea – AI image editing\n• Ideogram – Diagrams & presentations\n• Supabase – Database & backend\n• Revit / SketchUp / Rhino – Professional 3D design\n\n🎯 YOUR AI JOURNEY STARTS AT THREE LEVELS:\n\n🟢 BEGINNER: Explore AI tools, discover ideas, and improve your daily workflow.\n\n🟡 PRACTITIONER: Transform concepts into reality with advanced visualization, modeling, and design.\n\n🔴 EXPERT: Build intelligent agents, automate complex workflows, and connect multiple AI tools.\n\n💡 HERE’S WHAT MATTERS MOST:\n\nThe future won’t belong to those who simply use more tools. It will belong to those who know how to use technology creatively to solve real problems.\n\nAI doesn’t replace imagination. It gives imagination more power.\n\nLearn the tools. Build your skills. Experiment with ideas. Turn creativity into reality.\n\n🔥 DON’T JUST WATCH THE FUTURE OF DESIGN. START CREATING IT!\n\n👇 Which AI tool would you add to this list?\n\nFollow me @NelySb \n\n#ArtificialIntelligence #Architecture #InteriorDesign #AITools #Innovation #FutureOfDesign #Technology",
+    "status": "analyzed"
+  },
+  {
+    "id": "2125659035231780966",
+    "title": "Org Charts: una tela unica per gestire e monitorare tutti i Devin Bots",
+    "author": "Cognition (@cognition)",
+    "screen_name": "cognition",
+    "category": "🤖 Agenti & Coding AI",
+    "summary": "Cognition lancia Org Charts in Devin Bots: una vista unica in stile organigramma che raccoglie tutti i bot Devin, mostra l'avanzamento rispetto a obiettivi e risultati e segnala cosa richiede l'intervento umano.",
+    "points": [
+      "Un'unica canvas visiva dove vedere e organizzare tutti i Devin Bots come un organigramma",
+      "Monitoraggio dei progressi per risultati (outcomes) e obiettivi (goals)",
+      "Evidenzia cosa richiede attenzione o azione da parte dell'utente, riducendo il lavoro di supervisione",
+      "Disponibile da subito nella funzione Devin Bots"
+    ],
+    "use_case": "Utile a team e responsabili che gestiscono più agenti AI di coding in parallelo e hanno bisogno di una vista d'insieme per supervisionarli e intervenire solo dove serve.",
+    "tags": [
+      "#devin",
+      "#agenti",
+      "#cognition",
+      "#orchestrazione",
+      "#coding-ai"
+    ],
+    "url": "https://x.com/cognition/status/2125659035231780966",
+    "date": "25 Nov 2026",
+    "timestamp": 1795631581,
+    "text": "Introducing Org Charts\n\n▪️ One canvas for all your Devin Bots\n▪️ View progress across outcomes and goals\n▪️ See what needs your attention and action\n\nLive today in Devin Bots.",
+    "status": "analyzed"
+  },
+  {
+    "id": "2125270499835986006",
+    "title": "Firecrawl lancia il tracciamento voli in tempo reale per gli agenti AI",
+    "author": "Firecrawl (@firecrawl)",
+    "screen_name": "firecrawl",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Il plugin Firecrawl dà agli agenti AI accesso a dati di volo live: tracciamento di oltre 100.000 voli al giorno, ritardi e cancellazioni in più di 3.900 aeroporti, ground stop e code ai controlli di sicurezza. Il post lo propone come strumento per verificare la situazione prima di viaggiare nel periodo delle festività.",
+    "points": [
+      "Oltre 100.000 voli tracciati in tempo reale ogni giorno",
+      "Copertura di ritardi e cancellazioni in più di 3.900 aeroporti",
+      "Informazioni live su ground stop e code ai controlli di sicurezza",
+      "Si usa tramite il plugin Firecrawl, che porta i dati live direttamente agli agenti"
+    ],
+    "use_case": "Utile a chi viaggia e vuole chiedere al proprio agente AI lo stato aggiornato di voli e aeroporti prima di partire, e a chi costruisce agenti che hanno bisogno di dati web in tempo reale.",
+    "tags": [
+      "#firecrawl",
+      "#agenti",
+      "#plugin",
+      "#voli",
+      "#datilive"
+    ],
+    "url": "https://x.com/firecrawl/status/2125270499835986006",
+    "date": "24 Nov 2026",
+    "timestamp": 1795538947,
+    "text": "Introducing live flight tracking for agents\n\n→ 100,000+ flights a day, tracked live\n→ Delays &amp; cancellations at 3,900+ airports\n→ Ground stops &amp; security lines right now\n\nCheck before heading home for the holidays with the Firecrawl plugin.\n\nhttps://t.co/CrX1U8B9pv https://t.co/4h4Jw9ELo1",
+    "status": "analyzed"
+  },
+  {
+    "id": "2124508003789426839",
+    "title": "App in arrivo: l'enciclopedia di tutte le Apple Store del mondo",
+    "author": "Fran Besora (@ifrnb)",
+    "screen_name": "ifrnb",
+    "category": "🛠️ Strumenti & App",
+    "summary": "L'autore annuncia un'app in sviluppo che raccoglie tutte le Apple Store del mondo in un'enciclopedia consultabile. Permette di scoprire nuovi negozi, salvare i preferiti e segnare quelli visitati; la prima beta è annunciata come imminente e cerca tester.",
+    "points": [
+      "Enciclopedia che cataloga le Apple Store di tutto il mondo, comprese quelle di maggior pregio architettonico",
+      "Funzioni previste: scoperta di nuovi negozi, preferiti e segno di quelli già visitati",
+      "Annunciate anche altre funzioni ('e molto altro') senza dettagli specifici",
+      "Prima beta in arrivo a breve; l'autore cerca volontari per provarla tramite i commenti"
+    ],
+    "use_case": "Utile per appassionati di Apple, viaggiatori e amanti di architettura che vogliono tenere traccia delle Apple Store visitate e scoprirne di nuove; interessante anche come esempio di app indie in fase di beta testing.",
+    "tags": [
+      "#apple",
+      "#applestore",
+      "#app",
+      "#beta",
+      "#viaggi"
+    ],
+    "url": "https://x.com/ifrnb/status/2124508003789426839",
+    "date": "22 Nov 2026",
+    "timestamp": 1795357154,
+    "text": "Las Apple Store siempre han sido una parte fundamental del éxito de Apple. Y algunas son auténticas obras de arte.\n\n¿No sería genial tener una enciclopedia con todas las Apple Store del mundo?\n\n¡Pues muy pronto será una realidad!\n\nY no será solo una enciclopedia. También podrás descubrir nuevas tiendas, guardar tus favoritas, marcar las que has visitado y mucho más.\n\n¿A alguien le gustaría probarla? ¡Decídmelo en los comentarios! La primera beta estará disponible muy pronto.",
+    "status": "analyzed"
+  },
+  {
+    "id": "2123053283665203371",
+    "title": "MyClaw 3.0: colleghi AI pronti all'uso con harness multipli e cloud potente",
+    "author": "MyClaw (@MyClaw_Official)",
+    "screen_name": "MyClaw_Official",
+    "category": "🛠️ Strumenti & App",
+    "summary": "MyClaw 3.0 propone agenti AI \"già addestrati\" con strumenti integrati, invece di agenti vuoti da configurare. Supporta diversi harness di coding, un'ampia libreria di fonti dati live e un ambiente cloud dedicato con risorse elevate.",
+    "points": [
+      "Compatibile con più harness di agenti (Claude Code, Codex, Hermes, Pi, OpenClaw) con contesto condiviso tra loro",
+      "Oltre 5.000 fonti dati live già integrate, senza dover cercare e configurare API una per una",
+      "Cloud 'super computer' fino a 64 vCPU, 128 GB di RAM e 1,28 TB di storage",
+      "Utilizzabile da qualsiasi canale: browser, Slack, Teams, Telegram, WhatsApp; setup dichiarato in circa 30 secondi"
+    ],
+    "use_case": "Utile a sviluppatori e team che vogliono un agente AI operativo subito, accessibile dai canali di chat già in uso e con potenza di calcolo cloud, senza gestire infrastruttura e integrazioni a mano.",
+    "tags": [
+      "#myclaw",
+      "#agenti",
+      "#claudecode",
+      "#cloud",
+      "#automazione"
+    ],
+    "url": "https://x.com/MyClaw_Official/status/2123053283665203371",
+    "date": "18 Nov 2026",
+    "timestamp": 1795010321,
+    "text": "𝐈𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐢𝐧𝐠 𝐌𝐲𝐂𝐥𝐚𝐰 𝟑.𝟎\n\nRaised AI teammates with tools built in — not a blank agent you babysit.\n\n•𝐀𝐠𝐞𝐧𝐭 𝐰𝐢𝐭𝐡 𝐚𝐧𝐲 𝐡𝐚𝐫𝐧𝐞𝐬𝐬 — Claude Code · Codex · Hermes · Pi · OpenClaw — shared context. \n• 𝟓,𝟎𝟎𝟎+ 𝐥𝐢𝐯𝐞 𝐝𝐚𝐭𝐚 𝐬𝐨𝐮𝐫𝐜𝐞𝐬— Not a scavenger hunt for APIs. \n• 𝐂𝐥𝐨𝐮𝐝 𝐬𝐮𝐩𝐞𝐫 𝐜𝐨𝐦𝐩𝐮𝐭𝐞𝐫 —  up to 64 vCPU · 128GB RAM · 1.28T storage\n • 𝐀𝐧𝐲 𝐜𝐡𝐚𝐧𝐧𝐞𝐥— Browser, Slack, Teams, Telegram, WhatsApp\n\nReady in ~30 seconds → https://t.co/fkimOApReb",
+    "status": "analyzed"
+  },
+  {
+    "id": "2122757457101681075",
+    "title": "eve v1.0: disponibilità generale della piattaforma per agenti multi-tenant e governabili",
+    "author": "eve (@eve)",
+    "screen_name": "eve",
+    "category": "🤖 Agenti & Coding AI",
+    "summary": "eve raggiunge la disponibilità generale con la versione 1.0, offrendo una piattaforma per costruire e mettere in produzione agenti AI con harness proprio, supporto multi-tenant e multiplayer. Include strumenti di governance e tracciamento delle sessioni tramite Agent Runs e rendering delle UI degli agenti su framework web.",
+    "points": [
+      "Possibilità di costruire agenti sul proprio harness, senza vincolo a uno specifico runtime",
+      "Supporto per agenti multi-tenant e multiplayer, pensati per ambienti di produzione condivisi",
+      "Agent Runs per governare e tracciare le sessioni degli agenti",
+      "Rendering delle interfacce degli agenti tramite Next.js, Nuxt e altri framework"
+    ],
+    "use_case": "Utile a team di sviluppo che devono portare agenti AI in produzione per più clienti o utenti, con requisiti di osservabilità, controllo e interfacce integrate in app web.",
+    "tags": [
+      "#eve",
+      "#agenti",
+      "#multitenant",
+      "#governance",
+      "#nextjs"
+    ],
+    "url": "https://x.com/eve/status/2122757457101681075",
+    "date": "17 Nov 2026",
+    "timestamp": 1794939791,
+    "text": "eve is generally available with v1.0.\n\n•  Build agents on your own harness\n•  Ship multi-tenant, multiplayer agents\n•  Govern &amp; trace sessions with Agent Runs\n•  Render agent UIs via Next.js, Nuxt &amp; more\n\nRead the blog → https://t.co/z9FFQrpN8H https://t.co/sFcOIIdWAf",
+    "status": "analyzed"
+  },
+  {
     "id": "2122420182815592736",
     "title": "Nasiko: runtime open per governare agenti AI, token e permessi",
     "author": "Nasiko (@nasikolabs)",
