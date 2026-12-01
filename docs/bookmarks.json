@@ -1368,33 +1368,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2069726454620016681",
-    "title": "Stremio + Torrentio: streaming gratuito via addon open-source",
-    "author": "Oliver Kane (@oliverkaneAI)",
-    "screen_name": "oliverkaneAI",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Il post descrive la combinazione di Stremio (player multipiattaforma) con l'addon Torrentio, che cerca stream torrent e li riproduce direttamente, senza abbonamenti né account. Il tono è fortemente promozionale: le affermazioni su legalità e \"fine dell'industria\" non sono verificate e il contenuto riguarda la fruizione di materiale potenzialmente protetto da copyright.",
-    "points": [
-      "Stremio funziona come player su Windows, macOS, Linux, Android, iOS e TV, con addon installabili.",
-      "Torrentio è un addon che interroga più provider torrent e propone stream in 720p, 1080p o 4K, con supporto a HDR e sottotitoli.",
-      "Non richiede account né abbonamento; il software è dichiarato MIT License e open-source.",
-      "Non esiste un server centrale: l'architettura è distribuita sul dispositivo dell'utente, il che rende difficile la rimozione, ma implica che la riproduzione dipende da fonti torrent di terze parti e dalla legalità del contenuto."
-    ],
-    "use_case": "Utile per capire l'architettura di un player modulare con addon e il funzionamento dello scraping torrent, ma la fruizione di contenuti protetti senza licenza è illegale in molti paesi: meglio usarlo solo per contenuti liberi o di pubblico dominio.",
-    "tags": [
-      "#stremio",
-      "#torrentio",
-      "#opensource",
-      "#streaming",
-      "#addon"
-    ],
-    "url": "https://x.com/oliverkaneAI/status/2069726454620016681",
-    "date": "24 Giu 2026",
-    "timestamp": 1782296215,
-    "text": "🚨 TWO BULGARIANS JUST KILLED THE STREAMING INDUSTRY.\n\nIt's called Stremio + Torrentio. You get 4K content from Netflix, Disney+, Hulu, and HBO Max — combined — for free.\n\nHere's how it works.\n\nStremio is the player. Polished interface. Works on Windows, macOS, Linux, Android, iOS, and TV. Install it once and it looks like any premium streaming app.\n\nTorrentio is the addon. Add it to Stremio in one click. It scrapes every major torrent provider simultaneously and delivers the best available stream straight to your player. 720p, 1080p, 4K. You choose the quality. It finds the source.\n\n→ No account required\n→ No subscription\n→ Works on every device\n→ 4K and HDR supported\n→ Subtitles built in\n\nNetflix can't touch this. There is no central server to seize. No company to sue. No domain to kill. It lives on your device and pulls from the open internet.\n\nThe entire streaming industry runs on one assumption. That you'll keep paying $70/month instead of spending 5 minutes on GitHub.\n\nThat assumption just died in Sofia, Bulgaria.\n\nMIT License. 100% Open-source.\n\nGet the addon here: https://t.co/8mLFZRtxSE",
-    "status": "analyzed"
-  },
-  {
     "id": "2069296660606501291",
     "title": "Cheat sheet con circa 90 \"comandi\" per organizzare i prompt a Claude",
     "author": "Srishti (@srishtiberi)",
