@@ -2,9 +2,10 @@
 
 import json
 import sqlite3
+from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, Iterator, List, Optional
 
 from src.config import config
 
@@ -16,12 +17,23 @@ class Database:
         self.db_path = db_path or config.db_path
         self._init_db()
 
-    def _get_connection(self) -> sqlite3.Connection:
+    @contextmanager
+    def _get_connection(self) -> Iterator[sqlite3.Connection]:
+        """Apri una connessione e chiudila sempre all'uscita dal ``with``.
+
+        Il context manager nativo di ``sqlite3.Connection`` fa solo
+        commit/rollback: senza ``close()`` ogni chiamata lascia aperti i
+        file del database e il servizio watch esaurisce i file descriptor.
+        """
         conn = sqlite3.connect(str(self.db_path), timeout=30.0)
         conn.row_factory = sqlite3.Row
         conn.execute("PRAGMA journal_mode=WAL;")
         conn.execute("PRAGMA synchronous=NORMAL;")
-        return conn
+        try:
+            with conn:
+                yield conn
+        finally:
+            conn.close()
 
     def _init_db(self) -> None:
         with self._get_connection() as conn:

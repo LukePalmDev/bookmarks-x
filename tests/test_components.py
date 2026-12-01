@@ -1,6 +1,7 @@
 """Test unitari per i componenti principali di X-Gemini Bookmarks."""
 
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -70,6 +71,39 @@ class TestComponents(unittest.TestCase):
         stats_after = self.db.get_stats()
         self.assertEqual(stats_after["analyzed"], 1)
         self.assertEqual(stats_after["pending"], 0)
+
+    def test_repeated_database_cycles_do_not_leak_file_descriptors(self):
+        """Molti cicli di lettura/scrittura non devono far crescere i FD aperti."""
+        for i in range(15):
+            self.db.save_tweet(
+                {
+                    "tweet_id": str(1000 + i),
+                    "author_name": "Teser",
+                    "author_screen_name": "tester",
+                    "author_id": "1",
+                    "tweet_text": f"post {i}",
+                    "tweet_url": f"https://x.com/tester/status/{1000 + i}",
+                    "created_at": "2026-12-01T00:00:00Z",
+                }
+            )
+
+        def fd_count() -> int:
+            return len(os.listdir("/dev/fd"))
+
+        baseline = fd_count()
+        for _ in range(80):
+            self.db.is_tweet_saved("1000")
+            self.db.get_stats()
+            self.db.get_all_tweet_ids()
+            self.db.get_pending_analysis()
+            self.db.get_recent_bookmarks(limit=10)
+            self.db.get_bookmark("1000")
+        after = fd_count()
+        self.assertLessEqual(
+            after - baseline,
+            2,
+            f"SQLite connections leaked: baseline={baseline} after={after}",
+        )
 
     def test_markdown_exporter(self):
         bookmark = {
