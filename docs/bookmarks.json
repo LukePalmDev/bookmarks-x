@@ -1,5 +1,32 @@
 [
   {
+    "id": "2128597160765919570",
+    "title": "Photon aggiunge l'email agli agenti AI, con lo stesso codice di iMessage",
+    "author": "Photon (@PhotonHQ)",
+    "screen_name": "PhotonHQ",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Photon, che già assegnava un numero di telefono agli agenti AI per comunicare via iMessage, ora permette loro anche di inviare e ricevere email dal proprio dominio. Si usa la stessa interfaccia di codice impiegata per iMessage.",
+    "points": [
+      "Gli agenti AI possono inviare e ricevere email usando un dominio personalizzato dell'utente.",
+      "L'API è la stessa già usata per iMessage, quindi chi la usa non deve imparare un'integrazione nuova.",
+      "Gli agenti hanno più canali: numero di telefono e iMessage, e ora anche l'email.",
+      "Il primo dominio collegato è gratuito."
+    ],
+    "use_case": "Serve a chi sviluppa agenti AI che devono parlare con utenti o clienti su più canali (iMessage ed email) dal proprio dominio, senza gestire a mano server di posta o integrazioni separate.",
+    "tags": [
+      "#agenti",
+      "#email",
+      "#imessage",
+      "#api",
+      "#photon"
+    ],
+    "url": "https://x.com/PhotonHQ/status/2128597160765919570",
+    "date": "3 Dic 2026",
+    "timestamp": 1796332085,
+    "text": "Email is live on Photon 📧\n\nYour agent already has a phone number. Now it sends and receives email from your own domain, with the same code you use for iMessage.\n\nYour first domain is free: https://t.co/gQrz430uYx https://t.co/SkTU30H2Yv",
+    "status": "analyzed"
+  },
+  {
     "id": "2127618085117194743",
     "title": "Mappa degli strumenti AI per architetti e designer, dal brainstorming all'automazione",
     "author": "Michael Anderson (@NelySb)",
