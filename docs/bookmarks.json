@@ -27,6 +27,33 @@
     "status": "analyzed"
   },
   {
+    "id": "2127781553312854507",
+    "title": "Plugin Scenario per ChatGPT: generare video, immagini e 3D dalla chat",
+    "author": "Scenario (@Scenario_gg)",
+    "screen_name": "Scenario_gg",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Scenario ha lanciato un plugin per ChatGPT con cui si generano immagini, video e asset 3D direttamente dalla chat. Il plugin trasforma script e sketch in contenuti di produzione e mantiene lo stile visivo coerente dopo un solo addestramento.",
+    "points": [
+      "Da uno script il plugin genera storyboard, inquadrature, voiceover e colonna sonora in un unico flusso",
+      "Da uno sketch nasce un personaggio 3D già riggato e animato, capace di camminare, correre e ballare",
+      "Basta insegnare una volta il proprio stile artistico (style training) perché tutti gli output restino coerenti con il brand",
+      "Tutto si fa da ChatGPT, senza passare da tool di generazione separati"
+    ],
+    "use_case": "Serve a game designer, creator e team di marketing che vogliono prototipare storyboard, asset visivi e personaggi 3D con uno stile coerente, lavorando solo da ChatGPT.",
+    "tags": [
+      "#chatgpt",
+      "#generativeai",
+      "#3d",
+      "#video",
+      "#plugin"
+    ],
+    "url": "https://x.com/Scenario_gg/status/2127781553312854507",
+    "date": "1 Dic 2026",
+    "timestamp": 1796137629,
+    "text": "We just turned ChatGPT into an entire creative studio.\n\nThe Scenario plugin is live and your chat now makes video, images and 3D.\n\nhttps://t.co/K0CkwYIt4R\n\n> one script turns into a storyboard, every shot, the voiceover and the score\n\n> one sketch becomes a rigged 3D character that walks, runs and dances\n\n> teach it your art style once and everything it makes stays on brand",
+    "status": "analyzed"
+  },
+  {
     "id": "2127618085117194743",
     "title": "Mappa degli strumenti AI per architetti e designer, dal brainstorming all'automazione",
     "author": "Michael Anderson (@NelySb)",
