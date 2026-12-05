@@ -270,6 +270,33 @@
     "status": "analyzed"
   },
   {
+    "id": "2121015302049673591",
+    "title": "Poffle: note di riunione con AI on-device, acquisto unico senza abbonamento",
+    "author": "Poffle (@PoffleApp)",
+    "screen_name": "PoffleApp",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Poffle è un'app che genera note delle riunioni, elenchi di azioni da svolgere e riconoscimento di chi parla, elaborando tutto in locale sul dispositivo. Si paga una volta sola, 25 dollari, senza abbonamento.",
+    "points": [
+      "Trascrive le riunioni, ne ricava note e azioni da svolgere e riconosce chi parla (diarizzazione)",
+      "Elaborazione interamente on-device: l'audio non viene inviato a server cloud",
+      "Si paga 25 dollari una volta sola, invece dell'abbonamento tipico dei concorrenti (Otter, Fireflies, ecc.)",
+      "Il post non dice su quali piattaforme gira né quali modelli usa: da verificare prima dell'acquisto"
+    ],
+    "use_case": "Per professionisti e team che registrano riunioni con dati riservati e vogliono note e azioni automatiche senza mandare l'audio nel cloud e senza pagare un abbonamento.",
+    "tags": [
+      "#meetingnotes",
+      "#ondevice",
+      "#privacy",
+      "#trascrizione",
+      "#produttività"
+    ],
+    "url": "https://x.com/PoffleApp/status/2121015302049673591",
+    "date": "12 Nov 2026",
+    "timestamp": 1794524429,
+    "text": "Meeting notes, action items, speaker identification.\n\nFully on-device. $25 once, no subscription.",
+    "status": "analyzed"
+  },
+  {
     "id": "2120552706423366073",
     "title": "L'economia B2A: le aziende devono ora conquistare gli agenti AI come nuovi clienti",
     "author": "Justine Moore (@venturetwins)",
