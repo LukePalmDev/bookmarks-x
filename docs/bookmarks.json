@@ -1,5 +1,32 @@
 [
   {
+    "id": "2129590061796921560",
+    "title": "DESIGN.md: i design system di 84 siti famosi in file markdown per agenti AI",
+    "author": "Alif Hossain (@alifcoder)",
+    "screen_name": "alifcoder",
+    "category": "⚡ Risorse & GitHub",
+    "summary": "Una raccolta open source su GitHub contiene i design system di 84 siti noti (Stripe, Linear, Apple, Notion, Vercel, Tesla, Claude) in singoli file DESIGN.md. Inserendone uno nel progetto, l'agente AI genera interfacce coerenti con quello stile, senza prompt vaghi come \"rendilo moderno\".",
+    "points": [
+      "84 design system di siti di alto livello (Stripe, Linear, Apple, Notion, Vercel, Tesla, Claude) convertiti in markdown semplice",
+      "Ogni DESIGN.md riunisce in un solo file colori, tipografia, componenti, spaziature e do's & don'ts",
+      "Basta copiare il file nel progetto: l'agente AI lo usa come riferimento per costruire UI fedeli allo stile scelto",
+      "Repository gratuito con oltre 128K stelle su GitHub"
+    ],
+    "use_case": "Utile a sviluppatori e designer che usano agenti di coding (Claude Code, Cursor e simili) per generare frontend con un'identità visiva precisa, evitando risultati generici da prompt vaghi.",
+    "tags": [
+      "#designmd",
+      "#designsystem",
+      "#ui",
+      "#agenti",
+      "#github"
+    ],
+    "url": "https://x.com/alifcoder/status/2129590061796921560",
+    "date": "6 Dic 2026",
+    "timestamp": 1796568811,
+    "text": "Stop telling AI to \"make it look modern.\"\n\nSomeone pulled the design systems of 84 top websites into plain markdown files.\n\nStripe. Linear. Apple. Notion. Vercel. Tesla. Claude.\n\nDrop one DESIGN.md into your project → your AI agent builds UI that actually looks like it.\n\nColors, typography, components, spacing, do's & don'ts. All in one file.\n\n128K+ stars on GitHub. Free.",
+    "status": "analyzed"
+  },
+  {
     "id": "2128597160765919570",
     "title": "Photon aggiunge l'email agli agenti AI, con lo stesso codice di iMessage",
     "author": "Photon (@PhotonHQ)",
