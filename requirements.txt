@@ -4,4 +4,4 @@ rich>=15.0.0
 python-dotenv>=1.2.4
 pyyaml>=6.0.1
 httpx>=0.28.1
-pydantic>=2.14.3
+pydantic>=2.14.4
