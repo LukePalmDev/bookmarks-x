@@ -1,5 +1,29 @@
 [
   {
+    "id": "2131149096107049365",
+    "title": "Invito a unirsi a Radius condiviso da Pi",
+    "author": "Pi (@pidotdev)",
+    "screen_name": "pidotdev",
+    "category": "📰 News & Trend",
+    "summary": "L'autore invita gli utenti a unirsi a Radius tramite due link condivisi nel post. Il testo non fornisce ulteriori dettagli tecnici o contestuali sull'iniziativa.",
+    "points": [
+      "Richiamo diretto all'adesione a Radius",
+      "Presenza di due link esterni nel post",
+      "Assenza di dettagli descrittivi nel testo originale"
+    ],
+    "use_case": "Utile per chi segue Pi (@pidotdev) e vuole accedere rapidamente ai link relativi a Radius.",
+    "tags": [
+      "#radius",
+      "#news",
+      "#community"
+    ],
+    "url": "https://x.com/pidotdev/status/2131149096107049365",
+    "date": "10 Dic 2026",
+    "timestamp": 1796940514,
+    "text": "RADIUS! RADIUS! RADIUS! Join now\n\nhttps://t.co/dEwrgfXkGF https://t.co/nPzXfv0MLC",
+    "status": "analyzed"
+  },
+  {
     "id": "2130656711249920260",
     "title": "Passaggio di consegne tra Claude e Codex in Clonk per app MCP",
     "author": "Clonk (@clonkapp)",
