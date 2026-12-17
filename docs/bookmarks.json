@@ -1,5 +1,32 @@
 [
   {
+    "id": "2133599673437102411",
+    "title": "Freefall: alternativa open-source a Skydive per controllare il Mac con la voce",
+    "author": "Elias (@iam_elias1)",
+    "screen_name": "iam_elias1",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Freefall è un'alternativa open-source (licenza MIT) a Skydive per controllare macOS tramite comandi vocali e modelli AI. Combina un'app Swift nativa con un backend Python compatibile con modelli cloud e locali.",
+    "points": [
+      "Supporta diversi modelli cloud (OpenAI, Claude, Gemini, DeepSeek) e runtime locali (Ollama, LM Studio, vLLM).",
+      "Offre quattro modalità operative (Dry-run, Background, Drive, Guide) e un server MCP integrato.",
+      "Include misure di sicurezza: richiesta di conferma per azioni critiche, esclusione delle password e stop con doppio Esc.",
+      "Richiede Apple Silicon con macOS 14+ (Windows e Linux in anteprima) e al momento non è firmato da Apple."
+    ],
+    "use_case": "Utile per automatizzare azioni ripetitive su macOS tramite comandi vocali o per collegare il controllo dell'interfaccia ad altri agenti tramite MCP.",
+    "tags": [
+      "#ai",
+      "#macos",
+      "#opensource",
+      "#mcp",
+      "#automazione"
+    ],
+    "url": "https://x.com/iam_elias1/status/2133599673437102411",
+    "date": "17 Dic 2026",
+    "timestamp": 1797524777,
+    "text": "Someone just created free Skydive. \n\nOpenAI launched the original on Monday. Days later, there's an open-source take anyone can grab.\n\nIt's called Freefall.\n\nHold ⌃Space, say what you want, and it clicks, types and moves through your Mac.\n\nThe best part? You pick the brain:\n\n→ OpenAI, Claude, Gemini\n→ DeepSeek, OpenRouter\n→ Fully local with Ollama, LM Studio or vLLM\n→ Even your ChatGPT plan through Codex CLI\nUnder the hood:\n→ A Swift Mac app + a Python \"brain\"\n→ ScreenCaptureKit sends only the frames that change\n→ A planner model writes one command per line\n→ A safety gate checks each one before it runs\n→ Fresh frames flow back, and the loop continues\nThen there's Background mode.\n\nIt works inside another app while your pointer stays exactly where you left it.\n\nFour modes:\n→ Dry-run: shows the moves, touches nothing\n→ Background: works quietly beside you\n→ Drive: takes the mouse and keyboard\n→ Guide: points and explains\nLittle things like \"scroll down\" or \"next tab\" never hit a model. The repo reports about 23 ms.\nYour other agents can use it too, through the built-in MCP server.\nAnd it knows when to stop:\n\n→ Asks before sending, deleting or buying\n→ Never reads or sends passwords\n→ Esc twice kills everything\n\nBefore you jump:\n\n→ Made for Apple silicon, macOS 14+\n→ Windows and Linux are in preview\n→ Not Apple-signed yet, so first launch is manual\n→ Cloud models see your screen and bill you for usage\n\nThe code is free. MIT licensed. Yours to break, fix and build on.",
+    "status": "analyzed"
+  },
+  {
     "id": "2132011783615607243",
     "title": "Raccolta di 100 prompt per Claude orientati al 2027",
     "author": "Kshitij Mishra | AI & Tech (@DAIEvolutionHub)",
