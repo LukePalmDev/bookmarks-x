@@ -27,6 +27,31 @@
     "status": "analyzed"
   },
   {
+    "id": "2133262380209778980",
+    "title": "Guida al prompt engineering in 5 pagine",
+    "author": "Alex Prompter (@alex_prompter)",
+    "screen_name": "alex_prompter",
+    "category": "💡 Prompt & Guide",
+    "summary": "Il post condivide una risorsa sintetica dedicata al prompt engineering, raccolta in sole cinque pagine. L'obiettivo è offrire una panoramica rapida e accessibile sulla scrittura di prompt efficaci.",
+    "points": [
+      "Focus sul prompt engineering",
+      "Formato sintetico in 5 pagine",
+      "Link diretto alla risorsa esterna condivisa nel post"
+    ],
+    "use_case": "Utile per chi cerca un riferimento rapido e conciso per imparare o ripassare le basi del prompt engineering.",
+    "tags": [
+      "#promptengineering",
+      "#ai",
+      "#guide",
+      "#llm"
+    ],
+    "url": "https://x.com/alex_prompter/status/2133262380209778980",
+    "date": "16 Dic 2026",
+    "timestamp": 1797444360,
+    "text": "Prompt engineering in 5 pages https://t.co/cr9ay5bbmH",
+    "status": "analyzed"
+  },
+  {
     "id": "2132011783615607243",
     "title": "Raccolta di 100 prompt per Claude orientati al 2027",
     "author": "Kshitij Mishra | AI & Tech (@DAIEvolutionHub)",
