@@ -1281,6 +1281,32 @@
     "status": "analyzed"
   },
   {
+    "id": "2105330668603375935",
+    "title": "Supporto self-service di herdr per coding agent con nuova documentazione",
+    "author": "herdr (@herdrdev)",
+    "screen_name": "herdrdev",
+    "category": "🤖 Agenti & Coding AI",
+    "summary": "herdr ha pubblicato una nuova documentazione che permette a chi sviluppa coding agent di integrare il supporto per herdr in autonomia, senza attendere il team ufficiale.",
+    "points": [
+      "Integrazione autonoma di herdr per chi sta costruendo un coding agent",
+      "Disponibile la nuova documentazione dedicata per l'implementazione",
+      "Alcuni sviluppatori hanno già integrato e rilasciato il supporto"
+    ],
+    "use_case": "Utile per sviluppatori di coding agent che vogliono integrare il supporto a herdr rapidamente in autonomia.",
+    "tags": [
+      "#codingagent",
+      "#herdr",
+      "#sviluppo",
+      "#documentazione",
+      "#ai"
+    ],
+    "url": "https://x.com/herdrdev/status/2105330668603375935",
+    "date": "30 Set 2026",
+    "timestamp": 1790784921,
+    "text": "building a coding agent? you can add herdr support yourself. no waiting on us.\n\nnew docs: https://t.co/wXOe9oMlEq\n \nthanks to these folks for already shipping it 🫶 https://t.co/WIgARgqdpY",
+    "status": "analyzed"
+  },
+  {
     "id": "2105327223431737780",
     "title": "Ideogram 4.5: modello di editing immagini che evita l'accumulo di artefatti",
     "author": "Ideogram (@ideogram_ai)",
