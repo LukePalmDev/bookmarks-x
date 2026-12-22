@@ -934,6 +934,33 @@
     "status": "analyzed"
   },
   {
+    "id": "2111472054293913749",
+    "title": "Pele: nuova libreria veloce e leggera per diagrammi Mermaid",
+    "author": "kepano (@kepano)",
+    "screen_name": "kepano",
+    "category": "🛠️ Strumenti & App",
+    "summary": "kepano presenta Pele, una nuova libreria open source con licenza MIT per il rendering di diagrammi e grafici compatibile con la sintassi Mermaid. Sarà il nuovo motore di rendering nella prossima versione di Obsidian, ma è già utilizzabile.",
+    "points": [
+      "Da 100 a 500 volte più veloce rispetto a mermaid.js e con un bundle 6 volte più piccolo",
+      "Senza dipendenze esterne, facile da personalizzare nei temi e responsive",
+      "Compatibile con la sintassi Mermaid più recente e rilasciata con licenza MIT",
+      "Sostituirà mermaid.js nella prossima versione di Obsidian"
+    ],
+    "use_case": "Utile per sviluppatori e utenti di Obsidian che vogliono renderizzare diagrammi Mermaid in modo più rapido, leggero e personalizzabile.",
+    "tags": [
+      "#mermaid",
+      "#obsidian",
+      "#diagrammi",
+      "#opensource",
+      "#webdev"
+    ],
+    "url": "https://x.com/kepano/status/2111472054293913749",
+    "date": "17 Ott 2026",
+    "timestamp": 1792249141,
+    "text": "This is Pele, my new rendering library for diagrams and charts, compatible with the latest Mermaid syntax.\n\n- 100-500× faster than mermaid.js\n- 6× smaller bundle\n- No dependencies\n- Easy to theme\n- Responsive to device width\n\nIn pursuit of making Obsidian insanely fast and cohesively designed, I always found the Mermaid library to be too big, too slow, and too hard to theme. Pele will be the new renderer in the next version of Obsidian, but you can start using it now.\n\nPele [ˈpɛlɛ] is named after the goddess of volcanoes and fire. It's open source under the MIT license. Try the playground!",
+    "status": "analyzed"
+  },
+  {
     "id": "2111150820372931006",
     "title": "Indra: modello OCR da 1M parametri, 15x più veloce di Tesseract su CPU",
     "author": "Vik Paruchuri (@VikParuchuri)",
