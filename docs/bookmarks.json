@@ -1,32 +1,5 @@
 [
   {
-    "id": "2133599673437102411",
-    "title": "Freefall: alternativa open-source a Skydive per controllare il Mac con la voce",
-    "author": "Elias (@iam_elias1)",
-    "screen_name": "iam_elias1",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Freefall è un'alternativa open-source (licenza MIT) a Skydive per controllare macOS tramite comandi vocali e modelli AI. Combina un'app Swift nativa con un backend Python compatibile con modelli cloud e locali.",
-    "points": [
-      "Supporta diversi modelli cloud (OpenAI, Claude, Gemini, DeepSeek) e runtime locali (Ollama, LM Studio, vLLM).",
-      "Offre quattro modalità operative (Dry-run, Background, Drive, Guide) e un server MCP integrato.",
-      "Include misure di sicurezza: richiesta di conferma per azioni critiche, esclusione delle password e stop con doppio Esc.",
-      "Richiede Apple Silicon con macOS 14+ (Windows e Linux in anteprima) e al momento non è firmato da Apple."
-    ],
-    "use_case": "Utile per automatizzare azioni ripetitive su macOS tramite comandi vocali o per collegare il controllo dell'interfaccia ad altri agenti tramite MCP.",
-    "tags": [
-      "#ai",
-      "#macos",
-      "#opensource",
-      "#mcp",
-      "#automazione"
-    ],
-    "url": "https://x.com/iam_elias1/status/2133599673437102411",
-    "date": "17 Dic 2026",
-    "timestamp": 1797524777,
-    "text": "Someone just created free Skydive. \n\nOpenAI launched the original on Monday. Days later, there's an open-source take anyone can grab.\n\nIt's called Freefall.\n\nHold ⌃Space, say what you want, and it clicks, types and moves through your Mac.\n\nThe best part? You pick the brain:\n\n→ OpenAI, Claude, Gemini\n→ DeepSeek, OpenRouter\n→ Fully local with Ollama, LM Studio or vLLM\n→ Even your ChatGPT plan through Codex CLI\nUnder the hood:\n→ A Swift Mac app + a Python \"brain\"\n→ ScreenCaptureKit sends only the frames that change\n→ A planner model writes one command per line\n→ A safety gate checks each one before it runs\n→ Fresh frames flow back, and the loop continues\nThen there's Background mode.\n\nIt works inside another app while your pointer stays exactly where you left it.\n\nFour modes:\n→ Dry-run: shows the moves, touches nothing\n→ Background: works quietly beside you\n→ Drive: takes the mouse and keyboard\n→ Guide: points and explains\nLittle things like \"scroll down\" or \"next tab\" never hit a model. The repo reports about 23 ms.\nYour other agents can use it too, through the built-in MCP server.\nAnd it knows when to stop:\n\n→ Asks before sending, deleting or buying\n→ Never reads or sends passwords\n→ Esc twice kills everything\n\nBefore you jump:\n\n→ Made for Apple silicon, macOS 14+\n→ Windows and Linux are in preview\n→ Not Apple-signed yet, so first launch is manual\n→ Cloud models see your screen and bill you for usage\n\nThe code is free. MIT licensed. Yours to break, fix and build on.",
-    "status": "analyzed"
-  },
-  {
     "id": "2133262380209778980",
     "title": "Guida al prompt engineering in 5 pagine",
     "author": "Alex Prompter (@alex_prompter)",
@@ -74,30 +47,6 @@
     "date": "13 Dic 2026",
     "timestamp": 1797146194,
     "text": "100 Claude Prompts to Dominate 2027\n\nSave this post!! https://t.co/lm1z0vHHQJ",
-    "status": "analyzed"
-  },
-  {
-    "id": "2131149096107049365",
-    "title": "Invito a unirsi a Radius condiviso da Pi",
-    "author": "Pi (@pidotdev)",
-    "screen_name": "pidotdev",
-    "category": "📰 News & Trend",
-    "summary": "L'autore invita gli utenti a unirsi a Radius tramite due link condivisi nel post. Il testo non fornisce ulteriori dettagli tecnici o contestuali sull'iniziativa.",
-    "points": [
-      "Richiamo diretto all'adesione a Radius",
-      "Presenza di due link esterni nel post",
-      "Assenza di dettagli descrittivi nel testo originale"
-    ],
-    "use_case": "Utile per chi segue Pi (@pidotdev) e vuole accedere rapidamente ai link relativi a Radius.",
-    "tags": [
-      "#radius",
-      "#news",
-      "#community"
-    ],
-    "url": "https://x.com/pidotdev/status/2131149096107049365",
-    "date": "10 Dic 2026",
-    "timestamp": 1796940514,
-    "text": "RADIUS! RADIUS! RADIUS! Join now\n\nhttps://t.co/dEwrgfXkGF https://t.co/nPzXfv0MLC",
     "status": "analyzed"
   },
   {
@@ -155,33 +104,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2128597160765919570",
-    "title": "Photon aggiunge l'email agli agenti AI, con lo stesso codice di iMessage",
-    "author": "Photon (@PhotonHQ)",
-    "screen_name": "PhotonHQ",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Photon, che già assegnava un numero di telefono agli agenti AI per comunicare via iMessage, ora permette loro anche di inviare e ricevere email dal proprio dominio. Si usa la stessa interfaccia di codice impiegata per iMessage.",
-    "points": [
-      "Gli agenti AI possono inviare e ricevere email usando un dominio personalizzato dell'utente.",
-      "L'API è la stessa già usata per iMessage, quindi chi la usa non deve imparare un'integrazione nuova.",
-      "Gli agenti hanno più canali: numero di telefono e iMessage, e ora anche l'email.",
-      "Il primo dominio collegato è gratuito."
-    ],
-    "use_case": "Serve a chi sviluppa agenti AI che devono parlare con utenti o clienti su più canali (iMessage ed email) dal proprio dominio, senza gestire a mano server di posta o integrazioni separate.",
-    "tags": [
-      "#agenti",
-      "#email",
-      "#imessage",
-      "#api",
-      "#photon"
-    ],
-    "url": "https://x.com/PhotonHQ/status/2128597160765919570",
-    "date": "3 Dic 2026",
-    "timestamp": 1796332085,
-    "text": "Email is live on Photon 📧\n\nYour agent already has a phone number. Now it sends and receives email from your own domain, with the same code you use for iMessage.\n\nYour first domain is free: https://t.co/gQrz430uYx https://t.co/SkTU30H2Yv",
-    "status": "analyzed"
-  },
-  {
     "id": "2127781553312854507",
     "title": "Plugin Scenario per ChatGPT: generare video, immagini e 3D dalla chat",
     "author": "Scenario (@Scenario_gg)",
@@ -209,60 +131,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2125659035231780966",
-    "title": "Org Charts: una tela unica per gestire e monitorare tutti i Devin Bots",
-    "author": "Cognition (@cognition)",
-    "screen_name": "cognition",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "Cognition lancia Org Charts in Devin Bots: una vista unica in stile organigramma che raccoglie tutti i bot Devin, mostra l'avanzamento rispetto a obiettivi e risultati e segnala cosa richiede l'intervento umano.",
-    "points": [
-      "Un'unica canvas visiva dove vedere e organizzare tutti i Devin Bots come un organigramma",
-      "Monitoraggio dei progressi per risultati (outcomes) e obiettivi (goals)",
-      "Evidenzia cosa richiede attenzione o azione da parte dell'utente, riducendo il lavoro di supervisione",
-      "Disponibile da subito nella funzione Devin Bots"
-    ],
-    "use_case": "Utile a team e responsabili che gestiscono più agenti AI di coding in parallelo e hanno bisogno di una vista d'insieme per supervisionarli e intervenire solo dove serve.",
-    "tags": [
-      "#devin",
-      "#agenti",
-      "#cognition",
-      "#orchestrazione",
-      "#coding-ai"
-    ],
-    "url": "https://x.com/cognition/status/2125659035231780966",
-    "date": "25 Nov 2026",
-    "timestamp": 1795631581,
-    "text": "Introducing Org Charts\n\n▪️ One canvas for all your Devin Bots\n▪️ View progress across outcomes and goals\n▪️ See what needs your attention and action\n\nLive today in Devin Bots.",
-    "status": "analyzed"
-  },
-  {
-    "id": "2125270499835986006",
-    "title": "Firecrawl lancia il tracciamento voli in tempo reale per gli agenti AI",
-    "author": "Firecrawl (@firecrawl)",
-    "screen_name": "firecrawl",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Il plugin Firecrawl dà agli agenti AI accesso a dati di volo live: tracciamento di oltre 100.000 voli al giorno, ritardi e cancellazioni in più di 3.900 aeroporti, ground stop e code ai controlli di sicurezza. Il post lo propone come strumento per verificare la situazione prima di viaggiare nel periodo delle festività.",
-    "points": [
-      "Oltre 100.000 voli tracciati in tempo reale ogni giorno",
-      "Copertura di ritardi e cancellazioni in più di 3.900 aeroporti",
-      "Informazioni live su ground stop e code ai controlli di sicurezza",
-      "Si usa tramite il plugin Firecrawl, che porta i dati live direttamente agli agenti"
-    ],
-    "use_case": "Utile a chi viaggia e vuole chiedere al proprio agente AI lo stato aggiornato di voli e aeroporti prima di partire, e a chi costruisce agenti che hanno bisogno di dati web in tempo reale.",
-    "tags": [
-      "#firecrawl",
-      "#agenti",
-      "#plugin",
-      "#voli",
-      "#datilive"
-    ],
-    "url": "https://x.com/firecrawl/status/2125270499835986006",
-    "date": "24 Nov 2026",
-    "timestamp": 1795538947,
-    "text": "Introducing live flight tracking for agents\n\n→ 100,000+ flights a day, tracked live\n→ Delays &amp; cancellations at 3,900+ airports\n→ Ground stops &amp; security lines right now\n\nCheck before heading home for the holidays with the Firecrawl plugin.\n\nhttps://t.co/CrX1U8B9pv https://t.co/4h4Jw9ELo1",
-    "status": "analyzed"
-  },
-  {
     "id": "2124508003789426839",
     "title": "App in arrivo: l'enciclopedia di tutte le Apple Store del mondo",
     "author": "Fran Besora (@ifrnb)",
@@ -287,141 +155,6 @@
     "date": "22 Nov 2026",
     "timestamp": 1795357154,
     "text": "Las Apple Store siempre han sido una parte fundamental del éxito de Apple. Y algunas son auténticas obras de arte.\n\n¿No sería genial tener una enciclopedia con todas las Apple Store del mundo?\n\n¡Pues muy pronto será una realidad!\n\nY no será solo una enciclopedia. También podrás descubrir nuevas tiendas, guardar tus favoritas, marcar las que has visitado y mucho más.\n\n¿A alguien le gustaría probarla? ¡Decídmelo en los comentarios! La primera beta estará disponible muy pronto.",
-    "status": "analyzed"
-  },
-  {
-    "id": "2123053283665203371",
-    "title": "MyClaw 3.0: colleghi AI pronti all'uso con harness multipli e cloud potente",
-    "author": "MyClaw (@MyClaw_Official)",
-    "screen_name": "MyClaw_Official",
-    "category": "🛠️ Strumenti & App",
-    "summary": "MyClaw 3.0 propone agenti AI \"già addestrati\" con strumenti integrati, invece di agenti vuoti da configurare. Supporta diversi harness di coding, un'ampia libreria di fonti dati live e un ambiente cloud dedicato con risorse elevate.",
-    "points": [
-      "Compatibile con più harness di agenti (Claude Code, Codex, Hermes, Pi, OpenClaw) con contesto condiviso tra loro",
-      "Oltre 5.000 fonti dati live già integrate, senza dover cercare e configurare API una per una",
-      "Cloud 'super computer' fino a 64 vCPU, 128 GB di RAM e 1,28 TB di storage",
-      "Utilizzabile da qualsiasi canale: browser, Slack, Teams, Telegram, WhatsApp; setup dichiarato in circa 30 secondi"
-    ],
-    "use_case": "Utile a sviluppatori e team che vogliono un agente AI operativo subito, accessibile dai canali di chat già in uso e con potenza di calcolo cloud, senza gestire infrastruttura e integrazioni a mano.",
-    "tags": [
-      "#myclaw",
-      "#agenti",
-      "#claudecode",
-      "#cloud",
-      "#automazione"
-    ],
-    "url": "https://x.com/MyClaw_Official/status/2123053283665203371",
-    "date": "18 Nov 2026",
-    "timestamp": 1795010321,
-    "text": "𝐈𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐢𝐧𝐠 𝐌𝐲𝐂𝐥𝐚𝐰 𝟑.𝟎\n\nRaised AI teammates with tools built in — not a blank agent you babysit.\n\n•𝐀𝐠𝐞𝐧𝐭 𝐰𝐢𝐭𝐡 𝐚𝐧𝐲 𝐡𝐚𝐫𝐧𝐞𝐬𝐬 — Claude Code · Codex · Hermes · Pi · OpenClaw — shared context. \n• 𝟓,𝟎𝟎𝟎+ 𝐥𝐢𝐯𝐞 𝐝𝐚𝐭𝐚 𝐬𝐨𝐮𝐫𝐜𝐞𝐬— Not a scavenger hunt for APIs. \n• 𝐂𝐥𝐨𝐮𝐝 𝐬𝐮𝐩𝐞𝐫 𝐜𝐨𝐦𝐩𝐮𝐭𝐞𝐫 —  up to 64 vCPU · 128GB RAM · 1.28T storage\n • 𝐀𝐧𝐲 𝐜𝐡𝐚𝐧𝐧𝐞𝐥— Browser, Slack, Teams, Telegram, WhatsApp\n\nReady in ~30 seconds → https://t.co/fkimOApReb",
-    "status": "analyzed"
-  },
-  {
-    "id": "2122757457101681075",
-    "title": "eve v1.0: disponibilità generale della piattaforma per agenti multi-tenant e governabili",
-    "author": "eve (@eve)",
-    "screen_name": "eve",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "eve raggiunge la disponibilità generale con la versione 1.0, offrendo una piattaforma per costruire e mettere in produzione agenti AI con harness proprio, supporto multi-tenant e multiplayer. Include strumenti di governance e tracciamento delle sessioni tramite Agent Runs e rendering delle UI degli agenti su framework web.",
-    "points": [
-      "Possibilità di costruire agenti sul proprio harness, senza vincolo a uno specifico runtime",
-      "Supporto per agenti multi-tenant e multiplayer, pensati per ambienti di produzione condivisi",
-      "Agent Runs per governare e tracciare le sessioni degli agenti",
-      "Rendering delle interfacce degli agenti tramite Next.js, Nuxt e altri framework"
-    ],
-    "use_case": "Utile a team di sviluppo che devono portare agenti AI in produzione per più clienti o utenti, con requisiti di osservabilità, controllo e interfacce integrate in app web.",
-    "tags": [
-      "#eve",
-      "#agenti",
-      "#multitenant",
-      "#governance",
-      "#nextjs"
-    ],
-    "url": "https://x.com/eve/status/2122757457101681075",
-    "date": "17 Nov 2026",
-    "timestamp": 1794939791,
-    "text": "eve is generally available with v1.0.\n\n•  Build agents on your own harness\n•  Ship multi-tenant, multiplayer agents\n•  Govern &amp; trace sessions with Agent Runs\n•  Render agent UIs via Next.js, Nuxt &amp; more\n\nRead the blog → https://t.co/z9FFQrpN8H https://t.co/sFcOIIdWAf",
-    "status": "analyzed"
-  },
-  {
-    "id": "2122420182815592736",
-    "title": "Nasiko: runtime open per governare agenti AI, token e permessi",
-    "author": "Nasiko (@nasikolabs)",
-    "screen_name": "nasikolabs",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Nasiko è una piattaforma \"Open Runtime\" per gestire flotte di agenti AI da un unico punto: visibilità su ogni agente, routing verso il modello più adatto tramite un agent gateway e controllo di permessi e budget. Dichiara di ridurre la spesa in token fino al 50%.",
-    "points": [
-      "Visibilità centralizzata su tutti gli agenti in esecuzione, con focus sul monitoraggio della spesa di token (approccio 'TokenOps').",
-      "Agent gateway che instrada le richieste al modello più adatto per ridurre i costi (riduzione dichiarata fino al 50%).",
-      "Governance degli accessi: permessi sugli strumenti e budget configurabili per singolo agente e per team.",
-      "Installazione con un solo comando, mantenendo invariato il workflow esistente; prima fase sui token, poi sul controllo delle azioni degli agenti."
-    ],
-    "use_case": "Utile a team e aziende che eseguono più agenti AI in produzione e vogliono controllare costi, accessi ai tool e scelta dei modelli senza riscrivere i propri flussi di lavoro.",
-    "tags": [
-      "#agenti",
-      "#tokenops",
-      "#openruntime",
-      "#governance",
-      "#ai"
-    ],
-    "url": "https://x.com/nasikolabs/status/2122420182815592736",
-    "date": "16 Nov 2026",
-    "timestamp": 1794859378,
-    "text": "Nasiko - Open Runtime platform for managing AI agents.\nSee every agent. Cut token spend by up to 50%. Route to the right model with the agent gateway. Govern tool access. Set permissions and budgets per agent, per team. One command. Same workflow.\nOpen Runtime for agents starts now. First, every token. Next, every action!\nStart Free: https://t.co/ngMSk2TQ6R \n\n#ai #tokenops #openruntime #agents",
-    "status": "analyzed"
-  },
-  {
-    "id": "2122351489104609554",
-    "title": "Okara MCP: collega Claude, Cursor o Codex per analizzare e pubblicare contenuti sui social",
-    "author": "Okara (@askOkara)",
-    "screen_name": "askOkara",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Okara lancia un server MCP che permette di collegare client AI come Claude, Cursor, Codex o qualsiasi LLM compatibile per individuare lacune nei contenuti, correggere problemi e pubblicare post sui social. L'obiettivo dichiarato è aumentare traffico e ricavi.",
-    "points": [
-      "Integrazione tramite MCP: compatibile con Claude, Cursor, Codex e qualsiasi LLM che supporti il protocollo",
-      "Individua gap e problemi nei contenuti esistenti (analisi di tipo SEO/contenuti)",
-      "Pubblica i post direttamente su più canali social dall'interno dell'assistente AI",
-      "Pensato per crescita di traffico e ricavi, trasformando l'LLM in un agente di marketing operativo"
-    ],
-    "use_case": "Utile a founder, indie maker e team marketing che vogliono gestire analisi dei contenuti e distribuzione social direttamente dal proprio assistente AI, senza passare da più dashboard.",
-    "tags": [
-      "#mcp",
-      "#okara",
-      "#marketing",
-      "#claude",
-      "#automazione"
-    ],
-    "url": "https://x.com/askOkara/status/2122351489104609554",
-    "date": "16 Nov 2026",
-    "timestamp": 1794843001,
-    "text": "Today, we're introducing Okara MCP.\n\nConnect it to Claude, Cursor, Codex, or any LLM, and it finds gaps, fixes issues, and publishes your posts across socials to help you grow traffic and revenue.\n\nTry it now at https://t.co/dOxxjfqKy1 https://t.co/AzxsJnCXBg",
-    "status": "analyzed"
-  },
-  {
-    "id": "2121015302049673591",
-    "title": "Poffle: note di riunione con AI on-device, acquisto unico senza abbonamento",
-    "author": "Poffle (@PoffleApp)",
-    "screen_name": "PoffleApp",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Poffle è un'app che genera note delle riunioni, elenchi di azioni da svolgere e riconoscimento di chi parla, elaborando tutto in locale sul dispositivo. Si paga una volta sola, 25 dollari, senza abbonamento.",
-    "points": [
-      "Trascrive le riunioni, ne ricava note e azioni da svolgere e riconosce chi parla (diarizzazione)",
-      "Elaborazione interamente on-device: l'audio non viene inviato a server cloud",
-      "Si paga 25 dollari una volta sola, invece dell'abbonamento tipico dei concorrenti (Otter, Fireflies, ecc.)",
-      "Il post non dice su quali piattaforme gira né quali modelli usa: da verificare prima dell'acquisto"
-    ],
-    "use_case": "Per professionisti e team che registrano riunioni con dati riservati e vogliono note e azioni automatiche senza mandare l'audio nel cloud e senza pagare un abbonamento.",
-    "tags": [
-      "#meetingnotes",
-      "#ondevice",
-      "#privacy",
-      "#trascrizione",
-      "#produttività"
-    ],
-    "url": "https://x.com/PoffleApp/status/2121015302049673591",
-    "date": "12 Nov 2026",
-    "timestamp": 1794524429,
-    "text": "Meeting notes, action items, speaker identification.\n\nFully on-device. $25 once, no subscription.",
     "status": "analyzed"
   },
   {
@@ -963,32 +696,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2105330668603375935",
-    "title": "Supporto self-service di herdr per coding agent con nuova documentazione",
-    "author": "herdr (@herdrdev)",
-    "screen_name": "herdrdev",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "herdr ha pubblicato una nuova documentazione che permette a chi sviluppa coding agent di integrare il supporto per herdr in autonomia, senza attendere il team ufficiale.",
-    "points": [
-      "Integrazione autonoma di herdr per chi sta costruendo un coding agent",
-      "Disponibile la nuova documentazione dedicata per l'implementazione",
-      "Alcuni sviluppatori hanno già integrato e rilasciato il supporto"
-    ],
-    "use_case": "Utile per sviluppatori di coding agent che vogliono integrare il supporto a herdr rapidamente in autonomia.",
-    "tags": [
-      "#codingagent",
-      "#herdr",
-      "#sviluppo",
-      "#documentazione",
-      "#ai"
-    ],
-    "url": "https://x.com/herdrdev/status/2105330668603375935",
-    "date": "30 Set 2026",
-    "timestamp": 1790784921,
-    "text": "building a coding agent? you can add herdr support yourself. no waiting on us.\n\nnew docs: https://t.co/wXOe9oMlEq\n \nthanks to these folks for already shipping it 🫶 https://t.co/WIgARgqdpY",
-    "status": "analyzed"
-  },
-  {
     "id": "2105327223431737780",
     "title": "Ideogram 4.5: modello di editing immagini che evita l'accumulo di artefatti",
     "author": "Ideogram (@ideogram_ai)",
@@ -1040,31 +747,6 @@
     "date": "28 Ago 2026",
     "timestamp": 1787925518,
     "text": "🚨PEOPLE ARE USING NOTEBOOKLM TO MASS-PRODUCE SPECIALIZED CLAUDE SKILLS IN MINUTES.\n\nInstead of writing the same prompts repeatedly, they use curated knowledge to create reusable \"SKILL▪︎md\" files that help Claude deliver consistent results for specific tasks.\n\nHere's how it works 👇👇",
-    "status": "analyzed"
-  },
-  {
-    "id": "2093051281829167142",
-    "title": "ThisDay: app tutto-in-uno per gestire promemoria, attività, abitudini e note",
-    "author": "Agustin ✱Acu (@akilastudiocom)",
-    "screen_name": "akilastudiocom",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Presentazione di ThisDay, un'applicazione che centralizza in un unico spazio promemoria per attività, abitudini, eventi, note testuali, note vocali e foto.",
-    "points": [
-      "Unifica la gestione di attività, abitudini ed eventi",
-      "Supporta promemoria basati su note testuali, note vocali e foto",
-      "Raccoglie tutti i contenuti personali in un unico posto"
-    ],
-    "use_case": "Utile per chi cerca un'unica app per organizzare promemoria quotidiani di vario formato senza disperdere informazioni.",
-    "tags": [
-      "#produttività",
-      "#app",
-      "#promemoria",
-      "#organizzazione"
-    ],
-    "url": "https://x.com/akilastudiocom/status/2093051281829167142",
-    "date": "27 Ago 2026",
-    "timestamp": 1787857287,
-    "text": "Everything can be reminded of: Tasks, Habits, Events, Notes, Voice Notes, Photos → All in one place\n\nNot someday. ThisDay\n\nhttps://t.co/6rkWfcuNji https://t.co/etNtyd481u",
     "status": "analyzed"
   },
   {
