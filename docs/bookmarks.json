@@ -1,5 +1,30 @@
 [
   {
+    "id": "2135169578951135702",
+    "title": "Devin Outcomes: definire obiettivi e budget per l'agente AI",
+    "author": "Devin Developers (@devindevelopers)",
+    "screen_name": "devindevelopers",
+    "category": "🤖 Agenti & Coding AI",
+    "summary": "Devin Outcomes permette di assegnare a Devin un obiettivo chiaro e un budget definito, lasciando che l'agente gestisca autonomamente il resto del lavoro.",
+    "points": [
+      "Si fornisce a Devin un obiettivo chiaro da raggiungere.",
+      "Si imposta un budget per delimitare le risorse disponibili.",
+      "L'agente AI pianifica ed esegue autonomamente i passaggi necessari."
+    ],
+    "use_case": "Utile per sviluppatori e team che vogliono delegare task completi a un agente AI mantenendo il controllo su obiettivi e costi.",
+    "tags": [
+      "#devin",
+      "#agentiai",
+      "#codingai",
+      "#automazione"
+    ],
+    "url": "https://x.com/devindevelopers/status/2135169578951135702",
+    "date": "22 Dic 2026",
+    "timestamp": 1797899071,
+    "text": "With Devin Outcomes, you give Devin a clear goal and a budget, and let it figure out the rest.\n\nhttps://t.co/hvLsPonAll\n\nHere's how it works: https://t.co/mDEYNblzIB",
+    "status": "analyzed"
+  },
+  {
     "id": "2133262380209778980",
     "title": "Guida al prompt engineering in 5 pagine",
     "author": "Alex Prompter (@alex_prompter)",
