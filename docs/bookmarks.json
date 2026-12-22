@@ -1,5 +1,32 @@
 [
   {
+    "id": "2135457449041969372",
+    "title": "OrcaRouter introduce il supporto nativo per agenti AI",
+    "author": "OrcaRouter 🐳 (@OrcaRouter)",
+    "screen_name": "OrcaRouter",
+    "category": "🤖 Agenti & Coding AI",
+    "summary": "OrcaRouter è ora disponibile in modalità agent-native per tutti, offrendo integrazione diretta con agenti come Claude Code, Codex, Cursor, Hermes e Opencode. Permette di monitorare la spesa, noleggiare GPU entro un limite giornaliero e bloccare chiavi fuori controllo.",
+    "points": [
+      "Supporto agent-native attivabile in Settings › Agents",
+      "Compatibile con Claude Code, Codex, Cursor, Hermes, Opencode e altri",
+      "Consente di tracciare i costi e noleggiare GPU con un tetto giornaliero",
+      "Permette di contenere chiavi API con consumo anomalo"
+    ],
+    "use_case": "Utile per chi utilizza agenti di coding AI e vuole controllare automaticamente costi, utilizzo di GPU e sicurezza delle chiavi API.",
+    "tags": [
+      "#orcarouter",
+      "#agentiai",
+      "#coding",
+      "#llm",
+      "#gpu"
+    ],
+    "url": "https://x.com/OrcaRouter/status/2135457449041969372",
+    "date": "22 Dic 2026",
+    "timestamp": 1797967705,
+    "text": "OrcaRouter is now  for agent native for everyone!\n\nClaude Code, Codex, Cursor, Hermes, Opencode, and more can now:\n\n→ Tell you what you spent, how you spent \n→ Rent a GPU, inside a daily cap\n→ Rein in a runaway key\nAnd more…\n\nWatch it work ↓\nFind it in Settings › Agents: https://t.co/hVZ25jV7KO",
+    "status": "analyzed"
+  },
+  {
     "id": "2135169578951135702",
     "title": "Devin Outcomes: definire obiettivi e budget per l'agente AI",
     "author": "Devin Developers (@devindevelopers)",
