@@ -1,5 +1,30 @@
 [
   {
+    "id": "2135777764800069993",
+    "title": "Modelli AI gratuiti illimitati e sandbox inclusa",
+    "author": "Fab (@fabrice_mayrand)",
+    "screen_name": "fabrice_mayrand",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Il post segnala una piattaforma accessibile tramite link che offre l'utilizzo gratuito e illimitato di modelli AI. Include inoltre un ambiente sandbox gratuito per eseguire test.",
+    "points": [
+      "Accesso gratuito e illimitato a modelli AI tramite il link condiviso",
+      "Ambiente sandbox gratuito incluso nella piattaforma",
+      "Risorsa segnalata con due link di riferimento nel post"
+    ],
+    "use_case": "Utile per chi cerca strumenti gratuiti per testare modelli AI in un ambiente sandbox senza limiti di utilizzo.",
+    "tags": [
+      "#ai",
+      "#strumenti",
+      "#sandbox",
+      "#gratis"
+    ],
+    "url": "https://x.com/fabrice_mayrand/status/2135777764800069993",
+    "date": "23 Dic 2026",
+    "timestamp": 1798044074,
+    "text": "You can use unlimited free models on https://t.co/jT9Jw4qhZS \n\nEven comes with a free sandbox 🤯 https://t.co/CzMOtfLAEQ",
+    "status": "analyzed"
+  },
+  {
     "id": "2135457449041969372",
     "title": "OrcaRouter introduce il supporto nativo per agenti AI",
     "author": "OrcaRouter 🐳 (@OrcaRouter)",
