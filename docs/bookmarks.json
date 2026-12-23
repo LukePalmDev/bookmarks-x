@@ -27,6 +27,33 @@
     "status": "analyzed"
   },
   {
+    "id": "2135382322551877780",
+    "title": "AG-UI 1.0: protocollo aperto per collegare agenti AI a qualsiasi app",
+    "author": "Charly Wargnier (@DataChaz)",
+    "screen_name": "DataChaz",
+    "category": "🤖 Agenti & Coding AI",
+    "summary": "AG-UI raggiunge la versione 1.0 offrendo uno stream di eventi tipizzati per connettere qualsiasi agente AI a web app, mobile, terminale o Slack senza cablaggi personalizzati. Il progetto è open source, gratuito e basato su una specifica congelata con JSON Schema e SDK per TypeScript, Python e .NET.",
+    "points": [
+      "Stream unico di eventi tipizzati per token, tool call, stato condiviso e pause umane.",
+      "Compatibilità multipiattaforma: lo stesso agente può alimentare web, mobile, terminale o Slack.",
+      "Specifica 1.0 congelata con JSON Schema e SDK generati per TypeScript, Python e .NET.",
+      "Progetto open source e gratuito con 23.7k stelle su GitHub."
+    ],
+    "use_case": "Utile per sviluppatori che devono collegare agenti AI a diverse interfacce client evitando integrazioni frontend personalizzate.",
+    "tags": [
+      "#agui",
+      "#agenti",
+      "#opensource",
+      "#protocolli",
+      "#ai"
+    ],
+    "url": "https://x.com/DataChaz/status/2135382322551877780",
+    "date": "22 Dic 2026",
+    "timestamp": 1797949793,
+    "text": "THE OPEN PROTOCOL TO CONNECT ANY AI AGENT TO ANY APP\n\nAG-UI just reached 1.0:\n\nit replaces custom agent-to-frontend wiring with one event stream:\n\n> the agent emits typed events, any client renders them\n> streams tokens, tool calls, shared state and human pauses\n> the same agent can power a web app, a mobile app, a terminal or Slack\n> 1.0 is out with a frozen spec backed by a JSON Schema\n> TypeScript, Python and .NET SDKs generated from that spec\n\n100% FREE and open source.\n\nAlready 23.7k stars on GitHub.\n\nrepo in 🧵↓",
+    "status": "analyzed"
+  },
+  {
     "id": "2135169578951135702",
     "title": "Devin Outcomes: definire obiettivi e budget per l'agente AI",
     "author": "Devin Developers (@devindevelopers)",
