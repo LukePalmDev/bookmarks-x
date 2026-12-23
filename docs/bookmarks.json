@@ -452,33 +452,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2113232176280166746",
-    "title": "Strutturare un progetto Claude Code oltre la chat: la guida",
-    "author": "Allie (@AI_Reveals)",
-    "screen_name": "AI_Reveals",
-    "category": "💡 Prompt & Guide",
-    "summary": "Claude Code rende molto di più se il progetto è organizzato con file di configurazione e componenti dedicati, invece di essere usato come una semplice chat. Il post annuncia una guida passo passo che descrive questa struttura, ma il contenuto effettivo è disponibile solo tramite DM dopo commento.",
-    "points": [
-      "CLAUDE.md contiene le istruzioni generali valide per tutto il progetto.",
-      ".mcp.json definisce le integrazioni con strumenti esterni tramite MCP.",
-      "settings.json gestisce permessi e hook; i comandi personalizzati e le Skill coprono workflow ripetibili e competenze specifiche.",
-      "Gli Agenti servono per compiti specializzati. La guida completa non è pubblicata nel post, ma solo inviata via DM."
-    ],
-    "use_case": "Utile per chi usa Claude Code quotidianamente e vuole passare da prompt occasionali a un ambiente di lavoro configurato e riutilizzabile per progetti reali.",
-    "tags": [
-      "#claudecode",
-      "#agenti",
-      "#mcp",
-      "#produttivita",
-      "#ai"
-    ],
-    "url": "https://x.com/AI_Reveals/status/2113232176280166746",
-    "date": "22 Ott 2026",
-    "timestamp": 1792668787,
-    "text": "Most people use Claude Code like a chatbot.\n\nThat’s the mistake.\n\nClaude Code becomes far more powerful when you structure your project around:\n\n→ CLAUDE.md for project-wide instructions\n→ .mcp.json for tool integrations\n→ settings.json for permissions & hooks\n→ Custom commands for repeatable workflows\n→ Skills for task-specific expertise\n→ Agents for specialized work\n\nI turned this complete Claude Code project structure into a simple step-by-step guide.\n\nSave this. It can completely change how you work with Claude Code.\n\nComment: \"Code\" &  l'll DM it to you.",
-    "status": "analyzed"
-  },
-  {
     "id": "2111472054293913749",
     "title": "Pele: nuova libreria veloce e leggera per diagrammi Mermaid",
     "author": "kepano (@kepano)",
@@ -772,33 +745,6 @@
     "date": "30 Set 2026",
     "timestamp": 1790784099,
     "text": "Introducing Ideogram 4.5, the most precise edit model.\n\nWith each edit, leading models add artifacts, pixel shifts, and color changes. Ideogram 4.5 eliminates artifact buildup, making multi-turn editing possible.\n\nLive in Ideogram, the API, and launch partners. Open weights soon. https://t.co/cQZYfPBAw6",
-    "status": "analyzed"
-  },
-  {
-    "id": "2093337464215932962",
-    "title": "Creare Skill Claude specializzate con NotebookLM in pochi minuti",
-    "author": "David Marco💡 (@David_TornAI)",
-    "screen_name": "David_TornAI",
-    "category": "💡 Prompt & Guide",
-    "summary": "Il post descrive un workflow in cui si usa NotebookLM per generare rapidamente file SKILL.md riutilizzabili per Claude, così da non riscrivere ogni volta gli stessi prompt. L'idea è trasformare conoscenza curata in istruzioni standardizzate per task specifici.",
-    "points": [
-      "Le Skill di Claude sono file SKILL.md che contengono istruzioni riutilizzabili per un compito specifico.",
-      "NotebookLM viene usato come fonte di conoscenza curata da cui estrarre le istruzioni.",
-      "Lo scopo è ottenere risultati coerenti e ripetibili invece di riscrivere prompt ogni volta.",
-      "Il post è introduttivo: il tutorial completo non è incluso nel testo, quindi i passaggi operativi vanno verificati nel thread."
-    ],
-    "use_case": "Utile per chi usa Claude ripetutamente per gli stessi tipi di task (ricerca, scrittura, analisi) e vuole standardizzare il processo partendo da documentazione o fonti proprie.",
-    "tags": [
-      "#claude",
-      "#notebooklm",
-      "#skills",
-      "#prompt",
-      "#produttivita"
-    ],
-    "url": "https://x.com/David_TornAI/status/2093337464215932962",
-    "date": "28 Ago 2026",
-    "timestamp": 1787925518,
-    "text": "🚨PEOPLE ARE USING NOTEBOOKLM TO MASS-PRODUCE SPECIALIZED CLAUDE SKILLS IN MINUTES.\n\nInstead of writing the same prompts repeatedly, they use curated knowledge to create reusable \"SKILL▪︎md\" files that help Claude deliver consistent results for specific tasks.\n\nHere's how it works 👇👇",
     "status": "analyzed"
   },
   {
