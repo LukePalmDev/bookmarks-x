@@ -1,5 +1,30 @@
 [
   {
+    "id": "2136027852747505722",
+    "title": "Alternative open-source gratuite ai principali prodotti AI commerciali",
+    "author": "0xMarioNawfal (@RoundtableSpace)",
+    "screen_name": "RoundtableSpace",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Il post elenca diverse alternative open-source gratuite ai più diffusi strumenti AI proprietari, riprendendo una lista di 12 progetti condivisa da @eli__berman. Tra gli esempi citati figurano OpenCode per Claude Code, Open WebUI per ChatGPT e OpenHands per Devin.",
+    "points": [
+      "Alternative per coding e agenti: OpenCode (per Claude Code), OpenHands (per Devin) e OpenBot (per Grok Bot)",
+      "Alternative per chat e produttività: Open WebUI (per ChatGPT) e Open Notebook (per NotebookLM)",
+      "Alternative per audio e video: Voicebox (per ElevenLabs) e OpenCut (per CapCut)"
+    ],
+    "use_case": "Utile per sviluppatori e utenti che cercano soluzioni AI gratuite, personalizzabili e self-hosted in alternativa ai servizi commerciali a pagamento.",
+    "tags": [
+      "#ai",
+      "#opensource",
+      "#strumenti",
+      "#alternative"
+    ],
+    "url": "https://x.com/RoundtableSpace/status/2136027852747505722",
+    "date": "24 Dic 2026",
+    "timestamp": 1798103700,
+    "text": "Almost every big ai product has a free open-source version now\n\nClaude code → opencode\nchatgpt → open webui\ncapcut → opencut\nelevenlabs → voicebox\nnotebooklm → open notebook\ndevin → openhands\n\nSave this\n\nfull list of 12: https://t.co/JGHBLQ3Hta https://t.co/JJij9IUfpm",
+    "status": "analyzed"
+  },
+  {
     "id": "2135821136776868218",
     "title": "Agent Warehouse: agenti browser pronti all'uso senza integrazioni",
     "author": "Hedwig (@hedwigdotco)",
