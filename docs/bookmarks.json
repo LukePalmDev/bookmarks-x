@@ -1576,60 +1576,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2044065236789911931",
-    "title": "Warp integra CLI agent come Claude Code, Codex e Gemini CLI",
-    "author": "Warp (@warpdotdev)",
-    "screen_name": "warpdotdev",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Warp supporta ora in modo nativo l'esecuzione di CLI agent come Claude Code, Codex, OpenCode e Gemini CLI all'interno del terminale. Il post è un annuncio di prodotto: le funzioni descritte sono elencate ma non dettagliate tecnicamente.",
-    "points": [
-      "Supporto di prima classe per Claude Code, Codex, OpenCode e Gemini CLI",
-      "Vertical tabs per gestire più sessioni di agenti in parallelo",
-      "Notifiche quando un agente richiede l'intervento dell'utente",
-      "Code review integrata e controllo remoto da dispositivo mobile, con editor di input arricchito"
-    ],
-    "use_case": "Utile per chi usa più CLI agent contemporaneamente e vuole un unico terminale per orchestrarli, monitorarne lo stato e revisionarne il codice senza cambiare strumento.",
-    "tags": [
-      "#warp",
-      "#cli",
-      "#agenti",
-      "#claudecode",
-      "#terminale"
-    ],
-    "url": "https://x.com/warpdotdev/status/2044065236789911931",
-    "date": "14 Apr 2026",
-    "timestamp": 1776178104,
-    "text": "You can now run any CLI agent with first-class support in Warp, including Claude Code, Codex, OpenCode and Gemini CLI.\n\n• Vertical tabs\n• Notifications when they need you\n• Integrated code review\n• Remote control from mobile\n• Rich input editor\n\nDownload Warp for free today. https://t.co/3Q1VwJKUe2",
-    "status": "analyzed"
-  },
-  {
-    "id": "2042342957081035152",
-    "title": "Un agente AI open source per automatizzare la gestione degli incidenti notturni",
-    "author": "Vincent Hus (@vincent_hus)",
-    "screen_name": "vincent_hus",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "L'autore annuncia un progetto open source, rilasciato sotto licenza Apache 2.0, pensato per far svolgere a un'AI gran parte del lavoro di risposta a un incidente in produzione. Il post è un annuncio di intenti: non descrive ancora l'architettura né le funzionalità concrete.",
-    "points": [
-      "Problema di partenza: alla chiamata notturna (PagerDuty) l'ingegnere deve fare manualmente grep sui log, controllare le dashboard, correlare gli span e scrivere il postmortem.",
-      "Obiettivo: delegare all'AI la maggior parte di questi passaggi di triage, diagnosi e documentazione.",
-      "Il progetto è sviluppato pubblicamente (building in the open) e rilasciato sotto licenza Apache 2.0, quindi utilizzabile e modificabile liberamente.",
-      "Il post non specifica stack tecnico, modelli, integrazioni o livello di autonomia: per i dettagli occorre consultare il repository."
-    ],
-    "use_case": "Utile per team SRE e on-call che vogliono ridurre il tempo di triage e la stesura dei postmortem, e per chi valuta strumenti di incident response AI self-hosted o con licenza permissiva.",
-    "tags": [
-      "#aiops",
-      "#sre",
-      "#opensource",
-      "#agenti",
-      "#incident-response"
-    ],
-    "url": "https://x.com/vincent_hus/status/2042342957081035152",
-    "date": "9 Apr 2026",
-    "timestamp": 1775767480,
-    "text": "3am. PagerDuty fires. You grep logs, check dashboards, correlate spans, write a postmortem.\n\nAn AI should be doing most of that.\nWe're building it in the open. Apache 2.0.",
-    "status": "analyzed"
-  },
-  {
     "id": "2041951959050043503",
     "title": "Zed v0.231 introduce il Git graph integrato nell'editor",
     "author": "Zed (@zeddotdev)",
@@ -1652,87 +1598,6 @@
     "date": "8 Apr 2026",
     "timestamp": 1775674259,
     "text": "🚀 We just shipped v.0.231! \n\nGit graph is finally here: Open it from the git panel or the command palette (git graph: open). https://t.co/mrkg4ZoJSC",
-    "status": "analyzed"
-  },
-  {
-    "id": "2041928406158471299",
-    "title": "Factory lancia la sua app desktop nativa per agenti AI autonomi",
-    "author": "Factory (@FactoryAI)",
-    "screen_name": "FactoryAI",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Factory ha rilasciato un'app desktop nativa per gestire agenti AI autonomi che operano su tutte le parti di un'attività di sviluppo software. Il post è un annuncio di lancio molto breve e non descrive funzionalità, prezzi o requisiti tecnici.",
-    "points": [
-      "Rilascio dell'app desktop nativa di Factory, quindi un'interfaccia dedicata invece del solo accesso via browser o terminale (dedotto dal termine \"nativa\")",
-      "L'interfaccia è pensata per agenti AI autonomi, cioè sistemi che eseguono compiti senza supervisione continua",
-      "Il campo d'azione dichiarato è l'intero ciclo di un'attività software, non solo la scrittura del codice",
-      "Il post non specifica piattaforme supportate, funzionalità o modello di prezzo: per i dettagli serve il link all'annuncio completo"
-    ],
-    "use_case": "Utile per chi segue gli strumenti di agenti AI per lo sviluppo software e vuole capire rapidamente cosa offre Factory, con l'avvertenza che serve il link originale per le specifiche reali.",
-    "tags": [
-      "#factory",
-      "#agenti",
-      "#ai",
-      "#sviluppo",
-      "#app"
-    ],
-    "url": "https://x.com/FactoryAI/status/2041928406158471299",
-    "date": "8 Apr 2026",
-    "timestamp": 1775668643,
-    "text": "Today we're releasing the Factory desktop app. A native interface for autonomous AI agents that work across every part of your software business. https://t.co/17j06HMb2G",
-    "status": "analyzed"
-  },
-  {
-    "id": "2041549058012058043",
-    "title": "Superset: un IDE per eseguire agenti di coding AI in parallelo",
-    "author": "Paradev (formerly Superset) (@ParadevAI)",
-    "screen_name": "ParadevAI",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "Superset viene presentato come un IDE pensato per l'era degli agenti AI, con l'obiettivo di evitare di dover attendere il completamento di un agente prima di avviarne un altro. Il post è un annuncio di lancio molto breve e rimanda a un link esterno per i dettagli.",
-    "points": [
-      "Posizionamento: IDE progettato specificamente per lavorare con agenti AI, non per la sola scrittura manuale del codice",
-      "Problema affrontato: i coding agent richiedono tempo e bloccano il flusso di lavoro se eseguiti uno alla volta",
-      "Soluzione dichiarata: far girare più agenti di coding contemporaneamente (in parallelo)",
-      "Limiti del post: nessun dettaglio su architettura, modelli supportati, prezzi o disponibilità; le informazioni complete sono nel link allegato"
-    ],
-    "use_case": "Utile per sviluppatori che delegano task di coding a più agenti AI e vogliono parallelizzare il lavoro invece di aspettare ogni esecuzione in sequenza.",
-    "tags": [
-      "#ai",
-      "#agenti",
-      "#coding",
-      "#ide",
-      "#superset"
-    ],
-    "url": "https://x.com/ParadevAI/status/2041549058012058043",
-    "date": "7 Apr 2026",
-    "timestamp": 1775578200,
-    "text": "introducing superset \n\nthe IDE for the AI agent era\n\nstop waiting on coding agents\nrun them in parallel https://t.co/wJcHmynG35",
-    "status": "analyzed"
-  },
-  {
-    "id": "2040190298492702934",
-    "title": "Gemma 4 gira offline su Mac, con supporto ai tool nativo",
-    "author": "Osaurus (@OsaurusAI)",
-    "screen_name": "OsaurusAI",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Osaurus mostra Gemma 4 eseguito in locale su un Mac, senza connessione, con la possibilità di usare tool. Il post è un annuncio di un'app più che una descrizione tecnica, ma indica che i modelli aperti di Google ora possono essere usati per flussi agentici direttamente sull'hardware personale.",
-    "points": [
-      "Gemma 4 è presentato da Google come il suo modello aperto più capace finora, costruito con la stessa ricerca alla base di Gemini 3.",
-      "Il target dichiarato è il ragionamento avanzato e i workflow agentici eseguiti sul proprio hardware, senza API cloud.",
-      "Osaurus dimostra l'esecuzione locale su macOS offline e con supporto ai tool (function calling), elementi chiave per agenti privati.",
-      "Il post cita una licenza commerciale per Gemma 4, ma il testo è troncato, quindi i termini precisi vanno verificati nella fonte ufficiale."
-    ],
-    "use_case": "Utile per chi vuole far girare un agente con tool in locale su Mac, senza dipendere dal cloud né inviare dati a terzi.",
-    "tags": [
-      "#gemma4",
-      "#modelliLocali",
-      "#macos",
-      "#agenti",
-      "#opensource"
-    ],
-    "url": "https://x.com/OsaurusAI/status/2040190298492702934",
-    "date": "3 Apr 2026",
-    "timestamp": 1775254246,
-    "text": "Already running on your Mac. Offline. With tools. https://t.co/2zWuuxwDvE",
     "status": "analyzed"
   },
   {
@@ -1760,60 +1625,6 @@
     "date": "3 Apr 2026",
     "timestamp": 1775245841,
     "text": "Build Robots\nBuild Drones\nBuild Hexapods\nBuild Glasses\nBuild Radios\nBuild Clocks\nBuild Rovers\nBuild Wearables\nBuild Rockets\nBuild Exoskeletons\nBuild Sensors\nBuild it all \nhttps://t.co/cX95N84Zqn https://t.co/QQFsXOqYjw",
-    "status": "analyzed"
-  },
-  {
-    "id": "2039762895802597617",
-    "title": "Presunta versione open source gratuita di Claude Code su GitHub",
-    "author": "Abdulkadir | Cybersecurity (@cyber_razz)",
-    "screen_name": "cyber_razz",
-    "category": "⚡ Risorse & GitHub",
-    "summary": "Il post annuncia un repository GitHub che verrebbe presentato come versione gratuita e open source di Claude Code. Il testo non contiene dettagli tecnici, quindi non è verificabile cosa faccia davvero il progetto né se sia affiliato ad Anthropic.",
-    "points": [
-      "Il post è composto solo da un titolo promozionale (\"FREE OPEN CLAUDE CODE\") e due link abbreviati t.co, senza descrizione del funzionamento.",
-      "Il link al repository non è stato risolto, quindi non è possibile confermare licenza, autore, contenuto né presenza di codice malevolo.",
-      "\"Open\" e \"gratuito\" non implicano che il progetto sia ufficiale: un clone non ufficiale potrebbe richiedere ancora chiavi API a pagamento o usare un modello diverso.",
-      "Prima di usarlo conviene verificare sul repository: README, licenza, stelle e commit recenti, e non eseguire script o installare binari senza averli letti."
-    ],
-    "use_case": "Utile solo come segnalazione da verificare: vale la pena aprire il repository per capire se si tratta di un vero client open source per coding agent, prima di installarlo o di inserirvi credenziali.",
-    "tags": [
-      "#claudecode",
-      "#github",
-      "#opensource",
-      "#codingagent",
-      "#sicurezza"
-    ],
-    "url": "https://x.com/cyber_razz/status/2039762895802597617",
-    "date": "2 Apr 2026",
-    "timestamp": 1775152345,
-    "text": "FREE OPEN CLAUDE CODE \n\nGitHub link: https://t.co/tJwmJxXJM1\n\nEnjoy ;) https://t.co/qLQKYE74YR",
-    "status": "analyzed"
-  },
-  {
-    "id": "2037167239820890547",
-    "title": "Client database nativo per macOS con assistente AI integrato",
-    "author": "Tom Dörr (@tom_doerr)",
-    "screen_name": "tom_doerr",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Il post segnala un'applicazione desktop nativa per macOS che permette di gestire database e include un assistente AI. Il testo è molto breve e il link è l'unica fonte di dettagli su funzionalità e modelli supportati.",
-    "points": [
-      "Applicazione nativa per macOS, quindi non un'interfaccia web o Electron (dichiarazione del post, da verificare sul sito)",
-      "Funzione principale: client per database, cioè connessione e gestione dei dati tramite interfaccia grafica",
-      "Include un assistente AI integrato, la cui natura (generazione di query SQL, spiegazione dello schema, ecc.) non è specificata nel post",
-      "Il post non riporta prezzi, licenza, database supportati né stato del progetto: servono il link o il repository"
-    ],
-    "use_case": "Utile per chi lavora su database dal Mac e vuole un client leggero e nativo con supporto AI per scrivere o esplorare query, dopo aver verificato le funzionalità sul link.",
-    "tags": [
-      "#macos",
-      "#database",
-      "#ai",
-      "#strumenti",
-      "#sql"
-    ],
-    "url": "https://x.com/tom_doerr/status/2037167239820890547",
-    "date": "26 Mar 2026",
-    "timestamp": 1774533493,
-    "text": "Native macOS database client with AI assistant\n\nhttps://t.co/h6u7c43nZm https://t.co/y4pZN2cBqf",
     "status": "analyzed"
   },
   {
