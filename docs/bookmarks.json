@@ -1,5 +1,31 @@
 [
   {
+    "id": "2135821136776868218",
+    "title": "Agent Warehouse: agenti browser pronti all'uso senza integrazioni",
+    "author": "Hedwig (@hedwigdotco)",
+    "screen_name": "hedwigdotco",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Hedwig presenta Agent Warehouse, una piattaforma che offre agenti browser preconfigurati per automatizzare attività sul web senza scrivere prompt o configurare integrazioni. Il servizio è disponibile con prova gratuita.",
+    "points": [
+      "Lancio di Agent Warehouse con agenti browser già pronti",
+      "Approccio senza necessità di prompting manuale",
+      "Nessuna integrazione tecnica richiesta per l'utilizzo sul web",
+      "Accesso disponibile in prova gratuita tramite link dedicato"
+    ],
+    "use_case": "Utile per chi vuole automatizzare operazioni ripetitive sul browser senza dover configurare API, integrazioni o prompt complessi.",
+    "tags": [
+      "#ai",
+      "#agenti",
+      "#browser",
+      "#automazione"
+    ],
+    "url": "https://x.com/hedwigdotco/status/2135821136776868218",
+    "date": "23 Dic 2026",
+    "timestamp": 1798054415,
+    "text": "we are killing prompting forever. \n\nintroducing agent warehouse: ready-made browser agents for your whole web. no integrations needed.  \n\ntry it free: https://t.co/Xva9hPI2pf https://t.co/Y5MRAaHm0t",
+    "status": "analyzed"
+  },
+  {
     "id": "2135777764800069993",
     "title": "Modelli AI gratuiti illimitati e sandbox inclusa",
     "author": "Fab (@fabrice_mayrand)",
