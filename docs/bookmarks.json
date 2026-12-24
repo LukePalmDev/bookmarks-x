@@ -25,136 +25,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2135821136776868218",
-    "title": "Agent Warehouse: agenti browser pronti all'uso senza integrazioni",
-    "author": "Hedwig (@hedwigdotco)",
-    "screen_name": "hedwigdotco",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Hedwig presenta Agent Warehouse, una piattaforma che offre agenti browser preconfigurati per automatizzare attività sul web senza scrivere prompt o configurare integrazioni. Il servizio è disponibile con prova gratuita.",
-    "points": [
-      "Lancio di Agent Warehouse con agenti browser già pronti",
-      "Approccio senza necessità di prompting manuale",
-      "Nessuna integrazione tecnica richiesta per l'utilizzo sul web",
-      "Accesso disponibile in prova gratuita tramite link dedicato"
-    ],
-    "use_case": "Utile per chi vuole automatizzare operazioni ripetitive sul browser senza dover configurare API, integrazioni o prompt complessi.",
-    "tags": [
-      "#ai",
-      "#agenti",
-      "#browser",
-      "#automazione"
-    ],
-    "url": "https://x.com/hedwigdotco/status/2135821136776868218",
-    "date": "23 Dic 2026",
-    "timestamp": 1798054415,
-    "text": "we are killing prompting forever. \n\nintroducing agent warehouse: ready-made browser agents for your whole web. no integrations needed.  \n\ntry it free: https://t.co/Xva9hPI2pf https://t.co/Y5MRAaHm0t",
-    "status": "analyzed"
-  },
-  {
-    "id": "2135777764800069993",
-    "title": "Modelli AI gratuiti illimitati e sandbox inclusa",
-    "author": "Fab (@fabrice_mayrand)",
-    "screen_name": "fabrice_mayrand",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Il post segnala una piattaforma accessibile tramite link che offre l'utilizzo gratuito e illimitato di modelli AI. Include inoltre un ambiente sandbox gratuito per eseguire test.",
-    "points": [
-      "Accesso gratuito e illimitato a modelli AI tramite il link condiviso",
-      "Ambiente sandbox gratuito incluso nella piattaforma",
-      "Risorsa segnalata con due link di riferimento nel post"
-    ],
-    "use_case": "Utile per chi cerca strumenti gratuiti per testare modelli AI in un ambiente sandbox senza limiti di utilizzo.",
-    "tags": [
-      "#ai",
-      "#strumenti",
-      "#sandbox",
-      "#gratis"
-    ],
-    "url": "https://x.com/fabrice_mayrand/status/2135777764800069993",
-    "date": "23 Dic 2026",
-    "timestamp": 1798044074,
-    "text": "You can use unlimited free models on https://t.co/jT9Jw4qhZS \n\nEven comes with a free sandbox 🤯 https://t.co/CzMOtfLAEQ",
-    "status": "analyzed"
-  },
-  {
-    "id": "2135457449041969372",
-    "title": "OrcaRouter introduce il supporto nativo per agenti AI",
-    "author": "OrcaRouter 🐳 (@OrcaRouter)",
-    "screen_name": "OrcaRouter",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "OrcaRouter è ora disponibile in modalità agent-native per tutti, offrendo integrazione diretta con agenti come Claude Code, Codex, Cursor, Hermes e Opencode. Permette di monitorare la spesa, noleggiare GPU entro un limite giornaliero e bloccare chiavi fuori controllo.",
-    "points": [
-      "Supporto agent-native attivabile in Settings › Agents",
-      "Compatibile con Claude Code, Codex, Cursor, Hermes, Opencode e altri",
-      "Consente di tracciare i costi e noleggiare GPU con un tetto giornaliero",
-      "Permette di contenere chiavi API con consumo anomalo"
-    ],
-    "use_case": "Utile per chi utilizza agenti di coding AI e vuole controllare automaticamente costi, utilizzo di GPU e sicurezza delle chiavi API.",
-    "tags": [
-      "#orcarouter",
-      "#agentiai",
-      "#coding",
-      "#llm",
-      "#gpu"
-    ],
-    "url": "https://x.com/OrcaRouter/status/2135457449041969372",
-    "date": "22 Dic 2026",
-    "timestamp": 1797967705,
-    "text": "OrcaRouter is now  for agent native for everyone!\n\nClaude Code, Codex, Cursor, Hermes, Opencode, and more can now:\n\n→ Tell you what you spent, how you spent \n→ Rent a GPU, inside a daily cap\n→ Rein in a runaway key\nAnd more…\n\nWatch it work ↓\nFind it in Settings › Agents: https://t.co/hVZ25jV7KO",
-    "status": "analyzed"
-  },
-  {
-    "id": "2135382322551877780",
-    "title": "AG-UI 1.0: protocollo aperto per collegare agenti AI a qualsiasi app",
-    "author": "Charly Wargnier (@DataChaz)",
-    "screen_name": "DataChaz",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "AG-UI raggiunge la versione 1.0 offrendo uno stream di eventi tipizzati per connettere qualsiasi agente AI a web app, mobile, terminale o Slack senza cablaggi personalizzati. Il progetto è open source, gratuito e basato su una specifica congelata con JSON Schema e SDK per TypeScript, Python e .NET.",
-    "points": [
-      "Stream unico di eventi tipizzati per token, tool call, stato condiviso e pause umane.",
-      "Compatibilità multipiattaforma: lo stesso agente può alimentare web, mobile, terminale o Slack.",
-      "Specifica 1.0 congelata con JSON Schema e SDK generati per TypeScript, Python e .NET.",
-      "Progetto open source e gratuito con 23.7k stelle su GitHub."
-    ],
-    "use_case": "Utile per sviluppatori che devono collegare agenti AI a diverse interfacce client evitando integrazioni frontend personalizzate.",
-    "tags": [
-      "#agui",
-      "#agenti",
-      "#opensource",
-      "#protocolli",
-      "#ai"
-    ],
-    "url": "https://x.com/DataChaz/status/2135382322551877780",
-    "date": "22 Dic 2026",
-    "timestamp": 1797949793,
-    "text": "THE OPEN PROTOCOL TO CONNECT ANY AI AGENT TO ANY APP\n\nAG-UI just reached 1.0:\n\nit replaces custom agent-to-frontend wiring with one event stream:\n\n> the agent emits typed events, any client renders them\n> streams tokens, tool calls, shared state and human pauses\n> the same agent can power a web app, a mobile app, a terminal or Slack\n> 1.0 is out with a frozen spec backed by a JSON Schema\n> TypeScript, Python and .NET SDKs generated from that spec\n\n100% FREE and open source.\n\nAlready 23.7k stars on GitHub.\n\nrepo in 🧵↓",
-    "status": "analyzed"
-  },
-  {
-    "id": "2135169578951135702",
-    "title": "Devin Outcomes: definire obiettivi e budget per l'agente AI",
-    "author": "Devin Developers (@devindevelopers)",
-    "screen_name": "devindevelopers",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "Devin Outcomes permette di assegnare a Devin un obiettivo chiaro e un budget definito, lasciando che l'agente gestisca autonomamente il resto del lavoro.",
-    "points": [
-      "Si fornisce a Devin un obiettivo chiaro da raggiungere.",
-      "Si imposta un budget per delimitare le risorse disponibili.",
-      "L'agente AI pianifica ed esegue autonomamente i passaggi necessari."
-    ],
-    "use_case": "Utile per sviluppatori e team che vogliono delegare task completi a un agente AI mantenendo il controllo su obiettivi e costi.",
-    "tags": [
-      "#devin",
-      "#agentiai",
-      "#codingai",
-      "#automazione"
-    ],
-    "url": "https://x.com/devindevelopers/status/2135169578951135702",
-    "date": "22 Dic 2026",
-    "timestamp": 1797899071,
-    "text": "With Devin Outcomes, you give Devin a clear goal and a budget, and let it figure out the rest.\n\nhttps://t.co/hvLsPonAll\n\nHere's how it works: https://t.co/mDEYNblzIB",
-    "status": "analyzed"
-  },
-  {
     "id": "2133262380209778980",
     "title": "Guida al prompt engineering in 5 pagine",
     "author": "Alex Prompter (@alex_prompter)",
@@ -205,33 +75,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2130656711249920260",
-    "title": "Passaggio di consegne tra Claude e Codex in Clonk per app MCP",
-    "author": "Clonk (@clonkapp)",
-    "screen_name": "clonkapp",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Clonk ha introdotto la funzione di handoff per le app MCP, permettendo a Codex di subentrare a Claude a metà lavoro se quest'ultimo esaurisce la quota. Il passaggio conserva cronologia, plugin, sessioni browser e controllo del computer senza riavvii.",
-    "points": [
-      "Supporto all'handoff per applicazioni MCP all'interno di Clonk.",
-      "Codex subentra a Claude a metà attività quando termina la quota disponibile.",
-      "Mantiene intatti cronologia, plugin, browser autenticato e computer use.",
-      "Gestione di più abbonamenti in un'unica app senza dover riavviare."
-    ],
-    "use_case": "Utile per chi lavora con assistenti AI e vuole evitare interruzioni di flusso quando un modello raggiunge il limite di utilizzo.",
-    "tags": [
-      "#clonk",
-      "#mcp",
-      "#claude",
-      "#codex",
-      "#ai"
-    ],
-    "url": "https://x.com/clonkapp/status/2130656711249920260",
-    "date": "9 Dic 2026",
-    "timestamp": 1796823120,
-    "text": "we added Clonk handoff for MCP apps\n\nWhen Claude runs out of quota in the middle of your work, Codex can take over mid-task with the full history, plugins, logged-in browser and computer use\n\none app, all your subscriptions, no restarts ;-) https://t.co/l0YnHXP6GZ",
-    "status": "analyzed"
-  },
-  {
     "id": "2129590061796921560",
     "title": "DESIGN.md: i design system di 84 siti famosi in file markdown per agenti AI",
     "author": "Alif Hossain (@alifcoder)",
@@ -259,33 +102,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2127781553312854507",
-    "title": "Plugin Scenario per ChatGPT: generare video, immagini e 3D dalla chat",
-    "author": "Scenario (@Scenario_gg)",
-    "screen_name": "Scenario_gg",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Scenario ha lanciato un plugin per ChatGPT con cui si generano immagini, video e asset 3D direttamente dalla chat. Il plugin trasforma script e sketch in contenuti di produzione e mantiene lo stile visivo coerente dopo un solo addestramento.",
-    "points": [
-      "Da uno script il plugin genera storyboard, inquadrature, voiceover e colonna sonora in un unico flusso",
-      "Da uno sketch nasce un personaggio 3D già riggato e animato, capace di camminare, correre e ballare",
-      "Basta insegnare una volta il proprio stile artistico (style training) perché tutti gli output restino coerenti con il brand",
-      "Tutto si fa da ChatGPT, senza passare da tool di generazione separati"
-    ],
-    "use_case": "Serve a game designer, creator e team di marketing che vogliono prototipare storyboard, asset visivi e personaggi 3D con uno stile coerente, lavorando solo da ChatGPT.",
-    "tags": [
-      "#chatgpt",
-      "#generativeai",
-      "#3d",
-      "#video",
-      "#plugin"
-    ],
-    "url": "https://x.com/Scenario_gg/status/2127781553312854507",
-    "date": "1 Dic 2026",
-    "timestamp": 1796137629,
-    "text": "We just turned ChatGPT into an entire creative studio.\n\nThe Scenario plugin is live and your chat now makes video, images and 3D.\n\nhttps://t.co/K0CkwYIt4R\n\n> one script turns into a storyboard, every shot, the voiceover and the score\n\n> one sketch becomes a rigged 3D character that walks, runs and dances\n\n> teach it your art style once and everything it makes stays on brand",
-    "status": "analyzed"
-  },
-  {
     "id": "2124508003789426839",
     "title": "App in arrivo: l'enciclopedia di tutte le Apple Store del mondo",
     "author": "Fran Besora (@ifrnb)",
@@ -310,32 +126,6 @@
     "date": "22 Nov 2026",
     "timestamp": 1795357154,
     "text": "Las Apple Store siempre han sido una parte fundamental del éxito de Apple. Y algunas son auténticas obras de arte.\n\n¿No sería genial tener una enciclopedia con todas las Apple Store del mundo?\n\n¡Pues muy pronto será una realidad!\n\nY no será solo una enciclopedia. También podrás descubrir nuevas tiendas, guardar tus favoritas, marcar las que has visitado y mucho más.\n\n¿A alguien le gustaría probarla? ¡Decídmelo en los comentarios! La primera beta estará disponible muy pronto.",
-    "status": "analyzed"
-  },
-  {
-    "id": "2118774820293034437",
-    "title": "Lattice: un workspace locale completo per la ricerca e la scrittura in LaTeX",
-    "author": "Leonardo (@leoliuym)",
-    "screen_name": "leoliuym",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Lattice è un'applicazione open source che unifica file .tex, citazioni, note, slide e un agente AI in un unico ambiente di lavoro locale.",
-    "points": [
-      "Integrazione di file LaTeX, note e slide in un'unica interfaccia",
-      "Supporto per co-autori su Overleaf",
-      "Inclusione di un agente AI dedicato alla ricerca",
-      "Software gratuito e open source"
-    ],
-    "use_case": "Gestire l'intero flusso di lavoro di una ricerca accademica in un unico ambiente locale integrato.",
-    "tags": [
-      "#latex",
-      "#research",
-      "#opensource",
-      "#productivity"
-    ],
-    "url": "https://x.com/leoliuym/status/2118774820293034437",
-    "date": "6 Nov 2026",
-    "timestamp": 1793990256,
-    "text": "Introducing Lattice, a local LaTeX workspace for your research.\n\nA paper is more than a .tex file: the papers you cite, notes, slides, Overleaf co-authors and now an AI agent.\n\nI wanted it all in one app, so I built it.\n\nFree to download, open source:\nhttps://t.co/hnoC9AQ84m https://t.co/zNB1Ha3qfR",
     "status": "analyzed"
   },
   {
@@ -393,33 +183,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2115904821136114003",
-    "title": "Surya OCR 2.5: nuovo modello OCR open sotto 1B parametri",
-    "author": "Vik Paruchuri (@VikParuchuri)",
-    "screen_name": "VikParuchuri",
-    "category": "🔬 Modelli & Ricerca",
-    "summary": "Surya OCR 2.5 è un modello OCR open source da 689M parametri che, secondo l'autore, è il più accurato sotto 1 miliardo di parametri (85,9 su OmniParseBench). Rispetto alla versione precedente è circa 1,7 volte più veloce, con 4,5 pagine al secondo su H100.",
-    "points": [
-      "Accuratezza dichiarata di 85,9 su OmniParseBench, il punteggio più alto tra i modelli OCR open sotto 1B parametri secondo l'autore",
-      "Dimensione di 689M parametri, quindi più leggero di molti modelli OCR generalisti di grandi dimensioni",
-      "Velocità di 4,5 pagine al secondo su H100, con un miglioramento di circa 1,7x rispetto a Surya 2",
-      "Utilizza una tokenizzazione a livello di carattere, una scelta architetturale rilevante per la precisione nel riconoscimento del testo"
-    ],
-    "use_case": "Utile per chi deve digitalizzare documenti, PDF o scansioni in locale o su GPU singola senza dipendere da API cloud costose, privilegiando accuratezza e throughput.",
-    "tags": [
-      "#ocr",
-      "#surya",
-      "#opensource",
-      "#computervision",
-      "#ai"
-    ],
-    "url": "https://x.com/VikParuchuri/status/2115904821136114003",
-    "date": "29 Ott 2026",
-    "timestamp": 1793305995,
-    "text": "Introducing Surya OCR 2.5!\n\n- Most accurate open OCR model under 1B params (85.9 on OmniParseBench)\n- 1.7x faster than Surya 2, 4.5 pages/s on H100\n- 689M params, with character tokenization https://t.co/IvGMPoDWEr",
-    "status": "analyzed"
-  },
-  {
     "id": "2115829910476628118",
     "title": "CLAUDE.md con regole anti-errore per Claude Code, basato su una lista di Karpathy",
     "author": "Kaiju (@kaijucode)",
@@ -444,33 +207,6 @@
     "date": "29 Ott 2026",
     "timestamp": 1793288135,
     "text": "Andrej Karpathy went from 80% manual coding to 80% Claude in a few weeks. Then he listed the mistakes Claude still makes.\n\nI turned that list into one CLAUDE.md for Opus 5.5, Sonnet 5.5 & Fable 5.1, with a rule for each mistake.\n\nIt's f*cking unreal...\n\nDrop it in your project root and thank me later.\n\nbtw I also wrote a guide on reverse engineering software with Claude, which model gets which job so a pass costs $0.30 instead of $1.50, it's below 👇",
-    "status": "analyzed"
-  },
-  {
-    "id": "2115473600836964838",
-    "title": "MiniCPM-OCR: OCR locale su iPhone con verifica automatica dei risultati",
-    "author": "OpenBMB (@OpenBMB)",
-    "screen_name": "OpenBMB",
-    "category": "🛠️ Strumenti & App",
-    "summary": "OpenBMB presenta MiniCPM-OCR, una famiglia di modelli open-weight per l'estrazione di testo da documenti: la versione 1.0 (1B) per il parsing, e MiniCPM-OCR Jev (2B) che valuta l'accuratezza dell'output di diversi parser OCR assegnando un punteggio di correttezza da 0 a 1. Il post mostra l'esecuzione locale su iPhone e iPad.",
-    "points": [
-      "MiniCPM-OCR 1.0 (1B): 93.68 su Real5-OmniDocBench e 54.7 su OCRBench v2, con l'obiettivo di unire precisione ed efficienza di inferenza.",
-      "MiniCPM-OCR Jev (2B): modello di verifica che confronta testo, formule e tabelle estratti con l'immagine originale, indicando dove serve una revisione umana.",
-      "Pesi aperti con deploy flessibile tramite llama.cpp, vLLM, SGLang o Ollama, e codice open-source per il fine-tuning.",
-      "Test su documenti difficili: note manoscritte, formule complesse, giornali e scansioni di bassa qualità."
-    ],
-    "use_case": "Digitalizzare appunti, documenti scansionati o PDF complessi in locale, senza inviare i dati a servizi cloud, e verificare quali estrazioni richiedono un controllo manuale.",
-    "tags": [
-      "#ocr",
-      "#minicpm",
-      "#openbmb",
-      "#localai",
-      "#documenti"
-    ],
-    "url": "https://x.com/OpenBMB/status/2115473600836964838",
-    "date": "28 Ott 2026",
-    "timestamp": 1793203184,
-    "text": "🎬 MiniCPM-OCR in action — running locally on iPhone Duo and iPad.\nParse fast and accurately. Guard the results. All in your hands. 🙌\n\nHandwritten notes, complex formulas, newspapers, poor-quality scans—real documents put OCR to the test.\n\n📄 MiniCPM-OCR 1.0 — SOTA OCR performance and speed at 1B scale.\nIt achieves 93.68 on Real5-OmniDocBench and 54.7 on OCRBench v2, combining accurate document parsing with efficient inference.\n\n🛡️ MiniCPM-OCR Jev — A 2B decision model that checks OCR accuracy.\nIt approaches Qwen3.5-397B-A17B on JevOCRBench and works with outputs from different OCR parsers.\n\nWatch it compare parsed text, formulas, and tables with the original image and assign 0–1 correctness scores—helping you pick better results and identify what needs human review.\n\n🔓 Open weights. Deploy your way.\nRun with llama.cpp, vLLM, SGLang, or Ollama. Customize with open-source fine-tuning code.\n\nWatch it in action. 👇\n\n🔗 GitHub: https://t.co/2SlATAJk08\n🤗 Hugging Face: https://t.co/Ttq31GL8eJ\n👉 Try the Demo：https://t.co/QsFAJT3AFy\nUse the API：https://t.co/dP01jBS2j2",
     "status": "analyzed"
   },
   {
@@ -501,33 +237,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2115111877558898931",
-    "title": "Parallel Decisions API: decisioni AI con dati web aggiornati in tempo reale",
-    "author": "Parallel Web Systems (@p0)",
-    "screen_name": "p0",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Parallel lancia un'API che combina modelli decisionali con ricerca web in tempo reale, così una singola chiamata restituisce una risposta basata sia sul ragionamento del modello sia su notizie e dati recenti. Il prezzo dichiarato è di 0,001 $ per richiesta, con 5.000 richieste gratuite di prova.",
-    "points": [
-      "Combina un modello decisionale con ricerca web, risolvendo il problema della mancanza di aggiornamento dei modelli statici",
-      "Prezzo dichiarato di 0,001 $ per richiesta, con 5.000 richieste gratuite per la prova",
-      "Casi d'uso indicati: fact-checking di contenuti, aggiornamento di record bancari obsoleti, classificazione di lead con segnali freschi, backtest di strategie di trading, monitoraggio dell'inventario e-commerce dei concorrenti",
-      "Il post è un annuncio di prodotto: le affermazioni sulle prestazioni non sono verificate né supportate da benchmark pubblicati"
-    ],
-    "use_case": "Utile per sviluppatori e team dati che hanno bisogno di decisioni automatiche basate su informazioni aggiornate, come verifica di fatti, arricchimento di lead o monitoraggio della concorrenza, senza costruire una pipeline di ricerca web da zero.",
-    "tags": [
-      "#ai",
-      "#api",
-      "#webgrounding",
-      "#decisionai",
-      "#sviluppo"
-    ],
-    "url": "https://x.com/p0/status/2115111877558898931",
-    "date": "27 Ott 2026",
-    "timestamp": 1793116943,
-    "text": "Introducing the Parallel Decisions API: the first web-grounded decisions engine.\n\nDecision models like Jev can answer in an instant, but they lack the recency of current news. Now you can get both in a single call.\n\nDecisions API is live today at $0.001 per request.\n\nTry it with 5,000 free requests: https://t.co/tu4CidUdxV\n\nHere are some examples we've been experimenting with:\n\n- Fact-check content (@Grok is this true?)\n- Refresh stale banking records\n- Classify companies and leads with fresh signals\n- Backtest trading strategies\n- Track competitor e-commerce inventory",
-    "status": "analyzed"
-  },
-  {
     "id": "2113635335267643591",
     "title": "Scenario rilascia open source 1.300+ modelli 3D su Hugging Face",
     "author": "Scenario (@Scenario_gg)",
@@ -555,60 +264,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2111472054293913749",
-    "title": "Pele: nuova libreria veloce e leggera per diagrammi Mermaid",
-    "author": "kepano (@kepano)",
-    "screen_name": "kepano",
-    "category": "🛠️ Strumenti & App",
-    "summary": "kepano presenta Pele, una nuova libreria open source con licenza MIT per il rendering di diagrammi e grafici compatibile con la sintassi Mermaid. Sarà il nuovo motore di rendering nella prossima versione di Obsidian, ma è già utilizzabile.",
-    "points": [
-      "Da 100 a 500 volte più veloce rispetto a mermaid.js e con un bundle 6 volte più piccolo",
-      "Senza dipendenze esterne, facile da personalizzare nei temi e responsive",
-      "Compatibile con la sintassi Mermaid più recente e rilasciata con licenza MIT",
-      "Sostituirà mermaid.js nella prossima versione di Obsidian"
-    ],
-    "use_case": "Utile per sviluppatori e utenti di Obsidian che vogliono renderizzare diagrammi Mermaid in modo più rapido, leggero e personalizzabile.",
-    "tags": [
-      "#mermaid",
-      "#obsidian",
-      "#diagrammi",
-      "#opensource",
-      "#webdev"
-    ],
-    "url": "https://x.com/kepano/status/2111472054293913749",
-    "date": "17 Ott 2026",
-    "timestamp": 1792249141,
-    "text": "This is Pele, my new rendering library for diagrams and charts, compatible with the latest Mermaid syntax.\n\n- 100-500× faster than mermaid.js\n- 6× smaller bundle\n- No dependencies\n- Easy to theme\n- Responsive to device width\n\nIn pursuit of making Obsidian insanely fast and cohesively designed, I always found the Mermaid library to be too big, too slow, and too hard to theme. Pele will be the new renderer in the next version of Obsidian, but you can start using it now.\n\nPele [ˈpɛlɛ] is named after the goddess of volcanoes and fire. It's open source under the MIT license. Try the playground!",
-    "status": "analyzed"
-  },
-  {
-    "id": "2111150820372931006",
-    "title": "Indra: modello OCR da 1M parametri, 15x più veloce di Tesseract su CPU",
-    "author": "Vik Paruchuri (@VikParuchuri)",
-    "screen_name": "VikParuchuri",
-    "category": "🔬 Modelli & Ricerca",
-    "summary": "Il team ha rilasciato Indra, un modello OCR compatto da 1 milione di parametri che, secondo l'autore, è circa 15 volte più veloce di Tesseract su CPU e più accurato. Il post è breve e non riporta benchmark dettagliati né link al repository.",
-    "points": [
-      "Dimensione ridotta: circa 1M di parametri, pensato per girare su CPU senza GPU",
-      "Velocità dichiarata: circa 15x più veloce di Tesseract su CPU",
-      "Accuratezza superiore a Tesseract secondo l'autore, senza metriche pubblicate nel post",
-      "Il post non include dettagli su dataset, lingue supportate o licenza"
-    ],
-    "use_case": "Utile per chi cerca un OCR leggero da eseguire in locale o su dispositivi con risorse limitate, come alternativa a Tesseract, dopo aver verificato le prestazioni sui propri documenti.",
-    "tags": [
-      "#ocr",
-      "#machinelearning",
-      "#cpu",
-      "#tesseract",
-      "#modellileggeri"
-    ],
-    "url": "https://x.com/VikParuchuri/status/2111150820372931006",
-    "date": "16 Ott 2026",
-    "timestamp": 1792172553,
-    "text": "This week, we launched Indra, a 1M parameter OCR model that's 15x faster than Tesseract on CPU and much more accurate.\n\nI still can't believe how good this model is. https://t.co/VTLvxmMSaw",
-    "status": "analyzed"
-  },
-  {
     "id": "2111006741110682096",
     "title": "Notion + Grok Bot: un database di mental model che ti scrive ogni mattina",
     "author": "そう (@so_ainsight)",
@@ -633,33 +288,6 @@
     "date": "16 Ott 2026",
     "timestamp": 1792138202,
     "text": "Notion x Grok Bot、えぐい。\n\n海外で、Xのブックマークや読んだ本、講義のメモまでをNotionに集めている人がいます。作っているのは「メンタルモデル」（頭の整理に使う考え方の型）のデータベース。\n\n・XのブックマークはGrok Bot経由でNotionに取り込む\n・本や講義、会議メモなどいくつもの元ネタを横断する\n・毎朝、その日に考えられる型をメールで送る設計\n\nなど、ためた情報が毎朝ひとつの学びになって返ってくる仕組みらしいです👇",
-    "status": "analyzed"
-  },
-  {
-    "id": "2110828915866628236",
-    "title": "Panoramica settimanale sugli agenti AI personali di OpenAI, Google, Anthropic e altri",
-    "author": "OpenClaw🦞 (@openclaw)",
-    "screen_name": "openclaw",
-    "category": "📰 News & Trend",
-    "summary": "Il post è un rimando a un tracker che raccoglie le novità della settimana sugli agenti AI personali, citando un thread di @heyneighbor. Il testo non descrive i singoli annunci: indica solo gli attori coinvolti.",
-    "points": [
-      "Il post è un hub di aggiornamento: rimanda a un tracker dedicato per seguire il settore nel tempo",
-      "Il thread citato elenca attori come OpenAI, Meta, Google, Anthropic, Perplexity, Manus, Genspark e Lindy",
-      "Tra i player citati figurano anche OpenClaw, Nous Research, Underdog, MacPaw e Persona",
-      "Per i dettagli di ogni annuncio è necessario aprire il link, perché il testo del post non li riporta"
-    ],
-    "use_case": "Utile per chi vuole tenere d'occhio in modo rapido e centralizzato l'evoluzione degli agenti AI personali senza seguire ogni singolo annuncio.",
-    "tags": [
-      "#agenti",
-      "#ai",
-      "#news",
-      "#openclaw",
-      "#agentipersonali"
-    ],
-    "url": "https://x.com/openclaw/status/2110828915866628236",
-    "date": "15 Ott 2026",
-    "timestamp": 1792095805,
-    "text": "The world of personal agents keeps growing\n\nKeep track of it here",
     "status": "analyzed"
   },
   {
@@ -770,33 +398,6 @@
     "status": "analyzed"
   },
   {
-    "id": "2105695155164741984",
-    "title": "Google lancia la CLI di Stitch per generare design dal terminale",
-    "author": "Stitch by Google (@stitchbygoogle)",
-    "screen_name": "stitchbygoogle",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Google ha rilasciato @google/stitch, una CLI che porta Stitch (strumento di design generativo) nel terminale, completando l'offerta già composta da MCP e SDK. Permette di collegarla agenti di coding locali, generare schermate e design system e inviare snapshot del server di sviluppo locale a Stitch.",
-    "points": [
-      "Connessione agli agenti di coding AI locali tramite terminale",
-      "Generazione di schermate e design system direttamente da riga di comando",
-      "Invio di uno snapshot del server di sviluppo locale a Stitch",
-      "Utilizzabile anche tramite un agente come Antigravity, senza uscire dal terminale"
-    ],
-    "use_case": "Utile per sviluppatori e designer che vogliono generare o aggiornare interfacce e design system da terminale o da un agente di coding, senza passare dall'interfaccia web di Stitch.",
-    "tags": [
-      "#stitch",
-      "#cli",
-      "#google",
-      "#design",
-      "#agenti"
-    ],
-    "url": "https://x.com/stitchbygoogle/status/2105695155164741984",
-    "date": "1 Ott 2026",
-    "timestamp": 1790871821,
-    "text": "We have a Stitch MCP. We have a Stitch SDK. But, we don't have a Stitch CLI. Well, not until now.\n\nIntroducing the @google/stitch CLI:\n\n🔷 Connect to your local coding agents\n🔷 Generate screens and design systems\n🔷 Send a local dev server snapshot to Stitch\n\nDo it all without leaving the terminal or better yet, ask your favorite harness like @antigravity 😎\n\nLearn more 👇",
-    "status": "analyzed"
-  },
-  {
     "id": "2105431737262350346",
     "title": "Omni-IO Skills: far operare gli agenti con input e output multimodali nativi",
     "author": "AK (@_akhaliq)",
@@ -821,33 +422,6 @@
     "date": "30 Set 2026",
     "timestamp": 1790809017,
     "text": "Omni-IO Skills\n\nHarnessing Your Agent Omni-Native\n\npaper: https://t.co/k9IQB40rPe https://t.co/ymlAwTDGtU",
-    "status": "analyzed"
-  },
-  {
-    "id": "2105327223431737780",
-    "title": "Ideogram 4.5: modello di editing immagini che evita l'accumulo di artefatti",
-    "author": "Ideogram (@ideogram_ai)",
-    "screen_name": "ideogram_ai",
-    "category": "🔬 Modelli & Ricerca",
-    "summary": "Ideogram 4.5 è un modello di editing di immagini pensato per modifiche precise e ripetute. Secondo l'annuncio, riduce l'accumulo di artefatti, spostamenti di pixel e variazioni cromatiche tipici dei modelli concorrenti, rendendo possibile un editing multi-turno.",
-    "points": [
-      "Il problema affrontato: ad ogni modifica i modelli attuali introducono artefatti, shift dei pixel e cambi di colore che si sommano nelle iterazioni successive.",
-      "Obiettivo dichiarato: eliminare questo accumulo, così da poter applicare più modifiche in sequenza sulla stessa immagine.",
-      "Disponibilità: già live su Ideogram, tramite API e con launch partner; i pesi aperti (open weights) sono annunciati come prossimi.",
-      "Il post è un annuncio di prodotto: non riporta benchmark o metriche quantitative, quindi la superiorità va verificata con test propri."
-    ],
-    "use_case": "Utile per designer, creator e sviluppatori che devono fare ritocchi graduali su un'immagine senza perdere coerenza visiva, e per chi integra l'editing via API in pipeline di produzione.",
-    "tags": [
-      "#ideogram",
-      "#editingimmagini",
-      "#ai",
-      "#modellidiffusione",
-      "#openweights"
-    ],
-    "url": "https://x.com/ideogram_ai/status/2105327223431737780",
-    "date": "30 Set 2026",
-    "timestamp": 1790784099,
-    "text": "Introducing Ideogram 4.5, the most precise edit model.\n\nWith each edit, leading models add artifacts, pixel shifts, and color changes. Ideogram 4.5 eliminates artifact buildup, making multi-turn editing possible.\n\nLive in Ideogram, the API, and launch partners. Open weights soon. https://t.co/cQZYfPBAw6",
     "status": "analyzed"
   },
   {
@@ -902,60 +476,6 @@
     "date": "10 Lug 2026",
     "timestamp": 1783682849,
     "text": "I think this is something worth sharing — I tried TenPayGo on my recent trip to China.\n\nSignup was quick: just used my email (no Chinese phone number needed), got a verification code, and linked Apple Pay with one tap. No extra card entry. Then I was able to scan QR codes at restaurants and metro stations without fumbling for cash.\n\nOne small thing: I used Gmail because I read that some other providers might get a “closed beta” popup — not sure, but it worked fine for me.\n\nHonestly, once it was set up, I didn't think about payments again. That alone made the trip feel smoother.",
-    "status": "analyzed"
-  },
-  {
-    "id": "2075476892791214227",
-    "title": "Claude Code: strutturare progetti con memoria, skill, agenti e hook",
-    "author": "Parag pawar (@promptparag)",
-    "screen_name": "promptparag",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "Il post sostiene che configurare Claude Code con file di contesto, workflow, agenti, hook, strumenti esterni e permessi lo trasformi da chatbot a un assistente che conosce il repository e opera in autonomia. L'idea di fondo è passare dal \"fare domande\" all'assegnare responsabilità con regole esplicite, anche se i guadagni di velocità di \"10x\" non sono dimostrati.",
-    "points": [
-      "CLAUDE.md funge da memoria di progetto persistente, con convenzioni e contesto che Claude legge all'avvio della sessione.",
-      "Skills e agenti separano i workflow riutilizzabili dal lavoro parallelo: le skill si attivano quando pertinenti, i subagent gestiscono sotto-compiti in contesti isolati.",
-      "Hook e settings.json automatizzano il ciclo di vita (es. eseguire test prima di un commit) e definiscono permessi e guardrail.",
-      "MCP collega Claude a strumenti esterni (database, issue tracker, API), ampliando ciò che può fare oltre al codice locale."
-    ],
-    "use_case": "Utile per sviluppatori e team che usano Claude Code su repository reali e vogliono rendere ripetibili convenzioni, controlli di qualità e permessi invece di riscrivere ogni volta le stesse istruzioni.",
-    "tags": [
-      "#claudecode",
-      "#claude",
-      "#agenti",
-      "#sviluppo",
-      "#mcp"
-    ],
-    "url": "https://x.com/promptparag/status/2075476892791214227",
-    "date": "10 Lug 2026",
-    "timestamp": 1783667226,
-    "text": "Everyone is still prompting claude\na few teams are structuring it\n\nand the difference is insane\n\nonce you add:\n\nCLAUDE.md → project memory\nskills/ → auto-activated workflows\nagents/ → parallel workers\nhooks → lifecycle automation\nMCP → external tools\nsettings.json → permissions & guardrails\n\nClaude stops being a chatbot\n\nand starts acting like a senior engineer that knows your repo\n\nit remembers conventions\nruns tests before commits\nrefactors in your style\ncalls tools automatically\nsplits work across agents\n\nthis is not prompting anymore\n\nthis is giving Claude a brain + muscle + memory\n\nthe teams using structured Claude will ship 10x faster\nbecause they’re not asking AI for answers\n\nthey’re assigning it responsibilities\n\nbookmark this before everyone discovers CLAUDE.md\n\nRT if you’re building with Claude Code already",
-    "status": "analyzed"
-  },
-  {
-    "id": "2075249210140537148",
-    "title": "Claude e Genspark: design rapido con AI da mobile e social",
-    "author": "Future Stacked (@FutureStacked)",
-    "screen_name": "FutureStacked",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Il post presenta la combinazione di Claude e Genspark come strumento per creare rapidamente contenuti visivi e design, anche da app mobile e per i social. Il testo è promozionale e non dettaglia le funzionalità: l'elenco dei 5 punti è nel link allegato.",
-    "points": [
-      "Genspark usato insieme a Claude per progettare quasi qualsiasi cosa con l'AI in pochi minuti",
-      "Casi d'uso indicati: app mobile e contenuti per i social",
-      "Il post elenca 5 funzionalità, ma i dettagli sono solo nel link (non incluso nel testo)",
-      "L'autore indica la terza funzionalità come la preferita, senza specificarla nel testo"
-    ],
-    "use_case": "Utile per chi vuole prototipare grafiche, app o post social senza competenze di design, verificando prima nel link quali funzionalità sono davvero disponibili.",
-    "tags": [
-      "#claude",
-      "#genspark",
-      "#design",
-      "#ai",
-      "#social"
-    ],
-    "url": "https://x.com/FutureStacked/status/2075249210140537148",
-    "date": "9 Lug 2026",
-    "timestamp": 1783612942,
-    "text": "Claude + Genspark is a creative combo that’s hard to ignore.\n\nYou can design almost anything with AI in minutes from mobile apps to social content.\n\nHere are 5 features that stood out to us. (The 3rd one is our favorite.) https://t.co/yNIA5saVlr",
     "status": "analyzed"
   },
   {
@@ -1117,33 +637,6 @@
     "date": "19 Giu 2026",
     "timestamp": 1781876229,
     "text": "THE ENGINEER WHO BUILT CLAUDE CODE UNINSTALLED HIS IDE\n\nBoris Cherny doesn't write code anymore\n\nhe runs agent fleets\n\nhere's the 3-tier stack he actually uses:\n\ntier 1 → /loop (daytime)\nruns slash commands on a schedule inside live sessions.\none line deploys a junior engineer to watch your PRs 24/7:\n\n`/loop 5m /babysit`\n\n7 loops cover most of what your team does manually every day\n\ntier 2 → routines (overnight)\nruns on anthropic's infra while your laptop is closed\nhundreds of claude instances monitoring github, twitter, slack for product ideas. while he sleeps\n\n8 cron jobs...morning report...deep hygiene... weekly recap\n\ntier 3 → /batch + dynamic workflows (swarms)\ndescribe the job. claude writes the harness. fans out to thousands of agents\n\nreal example: migrate every callsite of `https://t.co/HD8d0QU6Pg` across a 4,000-file monorepo \n→ 800 agents, each with its own context window, worktree & adversarial reviewer\n\nthe bun team rewrote their entire zig codebase to rust this way\n\nthe compound effect isn't in the model it's in the system\n\nroutines write to `.claude/audit/` \n→ loops read and act on it \n→ big jobs trigger swarms \n→ swarms write results back \n→ saturday routine mines everything and updates CLAUDE.md\n\nthe engineer's job in 2026: design the harness. not write the code",
-    "status": "analyzed"
-  },
-  {
-    "id": "2059967680980128062",
-    "title": "Blume: strumento per codebase agent-native con contesto coerente",
-    "author": "blume (@BlumeDotCodes)",
-    "screen_name": "BlumeDotCodes",
-    "category": "🛠️ Strumenti & App",
-    "summary": "Blume è un'app pensata per organizzare una codebase in modo \"agent-native\", fornendo ai coding agent un contesto coerente e corretto per ridurre errori e interventi manuali. Il post annuncia la disponibilità su Mac e il lancio su Linux e Windows nella settimana successiva.",
-    "points": [
-      "Disponibile ora su macOS; versioni Linux e Windows annunciate per la settimana successiva al post.",
-      "Obiettivo dichiarato: ridurre la necessità di \"guidare\" manualmente i coding agent durante lo sviluppo.",
-      "Approccio basato su una codebase progettata per gli agenti, con contesto mantenuto in modo consistente.",
-      "Il post non entra nel dettaglio su architettura, formato del contesto o integrazioni: i benefici dichiarati (meno errori) vanno verificati nella documentazione."
-    ],
-    "use_case": "Utile per sviluppatori che usano coding agent su progetti di medie o grandi dimensioni e vogliono evitare di ripetere istruzioni di contesto a ogni sessione.",
-    "tags": [
-      "#coding",
-      "#agenti",
-      "#sviluppo",
-      "#macos",
-      "#strumenti"
-    ],
-    "url": "https://x.com/BlumeDotCodes/status/2059967680980128062",
-    "date": "28 Mag 2026",
-    "timestamp": 1779969542,
-    "text": "Tired of steering your coding agents? Blume is live on Mac and launching on Linux / Windows next week! \n\nBlume helps you build an agentic-native codebase with consistent and correct context. Fewer mistakes, fewer headaches.",
     "status": "analyzed"
   },
   {
@@ -1384,60 +877,6 @@
     "date": "23 Apr 2026",
     "timestamp": 1776955291,
     "text": "TIL, this exists 🤩 https://t.co/PR6new8x06",
-    "status": "analyzed"
-  },
-  {
-    "id": "2047081072400466129",
-    "title": "Google Cloud lancia un repo GitHub ufficiale di Agent Skills",
-    "author": "Jack Wotherspoon (@JackWoth98)",
-    "screen_name": "JackWoth98",
-    "category": "⚡ Risorse & GitHub",
-    "summary": "Google Cloud ha pubblicato un repository GitHub ufficiale con 13 Agent Skills pronte all'uso per Google Cloud. Le skill sono pensate per essere caricate in diversi agent harness di coding come Gemini CLI, Codex, Claude Code e OpenCode.",
-    "points": [
-      "Repository GitHub ufficiale di Google Cloud dedicato alle Agent Skills",
-      "13 skill nuove disponibili per Google Cloud",
-      "Compatibili con più agent harness: Gemini CLI, Codex, Claude Code, OpenCode",
-      "Il post rimanda a un blog post di lancio con i dettagli completi"
-    ],
-    "use_case": "Utile per sviluppatori che usano agenti di coding AI e vogliono farli operare su Google Cloud con istruzioni e strumenti già strutturati, senza doverli scrivere da zero.",
-    "tags": [
-      "#googlecloud",
-      "#agentskills",
-      "#agenti",
-      "#claudecode",
-      "#github"
-    ],
-    "url": "https://x.com/JackWoth98/status/2047081072400466129",
-    "date": "22 Apr 2026",
-    "timestamp": 1776897135,
-    "text": "Official Agent Skills for Google Cloud 🪄\n\nWe just launched an official GitHub repo for @googlecloud  Agent Skills.\n\n13 new skills to be used with the agent harness of your choice: Gemini CLI, Codex, Claude Code, OpenCode.\n\nRead the full launch blog or checkout the repo below 👇",
-    "status": "analyzed"
-  },
-  {
-    "id": "2046687947915718766",
-    "title": "Apollo Skills: meno token e tempi dimezzati per gli agenti AI",
-    "author": "Apollo (@apollographql)",
-    "screen_name": "apollographql",
-    "category": "🤖 Agenti & Coding AI",
-    "summary": "Il post confronta un agente che deve capire da solo come svolgere un compito con uno che usa Apollo Skills, cioè conoscenze preconfezionate. Con le Skills il consumo di token scende da circa 65k a 24k e il tempo di completamento da 5 a 2 minuti.",
-    "points": [
-      "Il confronto è tra un agente che deve ricostruire il procedimento (\"figure it out\") e uno che dispone già di quella conoscenza (\"already knows\").",
-      "Consumo di token ridotto da circa 65k a 24k, con un calo di circa il 63%.",
-      "Tempo di completamento ridotto da 5 a 2 minuti, quindi più che dimezzato.",
-      "Il post non descrive nel dettaglio il formato delle Skills né la metodologia del benchmark; i numeri vanno quindi letti come indicazioni dell'autore, da verificare."
-    ],
-    "use_case": "Utile per chi sviluppa agenti AI che interagiscono con Apollo (es. GraphQL) e vuole ridurre costi di token e latenza fornendo al modello conoscenze già pronte invece di farle esplorare ogni volta.",
-    "tags": [
-      "#apollo",
-      "#agenti",
-      "#skills",
-      "#llm",
-      "#graphql"
-    ],
-    "url": "https://x.com/apollographql/status/2046687947915718766",
-    "date": "21 Apr 2026",
-    "timestamp": 1776803407,
-    "text": "What happens when an agent has to figure it out vs. when it already knows?\n\nWith Apollo Skills, token consumption reduces from 65k --&gt; 24K.\n\nTime to completion comes down from 5 min --&gt; 2 min. https://t.co/oAVPtAaAhh",
     "status": "analyzed"
   },
   {
