@@ -1,5 +1,32 @@
 [
   {
+    "id": "2136054346588524971",
+    "title": "12 alternative open-source self-hosted ai principali prodotti AI",
+    "author": "byte (@byteonai)",
+    "screen_name": "byteonai",
+    "category": "⚡ Risorse & GitHub",
+    "summary": "Il post elenca 12 alternative open-source e self-hosted ai più noti strumenti AI commerciali, spaziando da agenti di coding a interfacce chat, clonazione vocale e trascrizione. L'autore evidenzia che, pur con eventuali costi per funzioni premium o requisiti di branding, tutte le soluzioni possono essere ospitate autonomamente.",
+    "points": [
+      "Copre 12 alternative a prodotti popolari, tra cui OpenCode (Claude Code), Open WebUI (ChatGPT) e OpenHands (Devin).",
+      "Include strumenti per coding, design, video editing, sintesi vocale, trascrizione meeting, SEO e assistenti per Slack/Teams.",
+      "Tutte le 12 soluzioni possono essere eseguite in self-hosting per avere maggiore controllo su modelli e dati.",
+      "Alcuni progetti mantengono opzioni a pagamento per funzionalità avanzate o requisiti di branding specifici."
+    ],
+    "use_case": "Utile per sviluppatori e team che cercano alternative open-source e self-hosted per sostituire gli abbonamenti a servizi AI commerciali.",
+    "tags": [
+      "#opensource",
+      "#selfhosted",
+      "#ai",
+      "#github",
+      "#strumenti"
+    ],
+    "url": "https://x.com/byteonai/status/2136054346588524971",
+    "date": "24 Dic 2026",
+    "timestamp": 1798110016,
+    "text": "Open-source is f*** amazing\n\nalmost every popular AI product has an open-source alternative now.\n\nhere are 12 worth bookmarking 👇\n\n01 / Grok Bot → OpenBot (16.7K)\nbuild your own AI coworkers using any model or agent framework.\n\n02 / Claude Code → OpenCode (235.5K)\na coding agent that lets you choose your own AI model.\n\n03 / ChatGPT → Open WebUI (161.8K)\nhost your own AI chat interface and run models offline.\n\n04 / Claude Design → OpenDesign (113.2K)\nturn a simple brief into a prototype using your design system.\n\n05 / CapCut → OpenCut (100.9K)\nedit videos directly in your browser.\n\n06 / Devin → OpenHands (96.2K)\nrun autonomous coding agents on your own infrastructure.\n\n07 / ElevenLabs → Voicebox (63.5K)\nclone your voice locally with just seconds of audio.\n\n08 / NotebookLM → Open Notebook (43.1K)\nturn documents and research into notes and podcasts.\n\n09 / Granola → Meetily (33.6K)\ntranscribe meetings and generate notes on your device.\n\n10 / Semrush → OpenSEO (31.2K)\nresearch keywords, track rankings and audit websites.\n\n11 / Wispr Flow → OpenWhispr (14K)\nturn speech into text, even without internet.\n\n12 / Viktor → OpenTag (1.3K)\nan AI coworker for Slack and Teams that asks before writing.\n\nsome still charge for premium features, models or data. Open WebUI also has a branding requirement.\n\nbut you can self-host all 12.\n\nhonestly, GitHub is the first place I'd check before paying for another AI subscription.",
+    "status": "analyzed"
+  },
+  {
     "id": "2136027852747505722",
     "title": "Alternative open-source gratuite ai principali prodotti AI commerciali",
     "author": "0xMarioNawfal (@RoundtableSpace)",
