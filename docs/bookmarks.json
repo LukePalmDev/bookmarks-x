@@ -1,5 +1,30 @@
 [
   {
+    "id": "2136902780065624082",
+    "title": "Disponibile il report State of Obsidian 2026 con dati degli utenti",
+    "author": "Obsidian (@obsdmd)",
+    "screen_name": "obsdmd",
+    "category": "🛠️ Strumenti & App",
+    "summary": "Obsidian ha pubblicato i risultati del sondaggio State of Obsidian 2026. Il report permette di esplorare 272.344 dati e risposte degli utenti per confrontare le proprie abitudini d'uso.",
+    "points": [
+      "Pubblicazione ufficiale del report annuale State of Obsidian 2026.",
+      "Accesso a 272.344 punti dati e risposte raccolte dalla community.",
+      "Possibilità di confrontare le proprie risposte con i trend generali di utilizzo."
+    ],
+    "use_case": "Utile per chi utilizza Obsidian e vuole confrontare il proprio flusso di lavoro con quello della community.",
+    "tags": [
+      "#obsidian",
+      "#produttività",
+      "#pkm",
+      "#sondaggio"
+    ],
+    "url": "https://x.com/obsdmd/status/2136902780065624082",
+    "date": "26 Dic 2026",
+    "timestamp": 1798312299,
+    "text": "State of Obsidian 2026 is here! You shared how you use Obsidian. Now you can explore 272,344 data points and user responses to see how your answers fit in. https://t.co/efMn23gYeI",
+    "status": "analyzed"
+  },
+  {
     "id": "2136054346588524971",
     "title": "12 alternative open-source self-hosted ai principali prodotti AI",
     "author": "byte (@byteonai)",
