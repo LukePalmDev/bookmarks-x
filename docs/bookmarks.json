@@ -1,5 +1,32 @@
 [
   {
+    "id": "2136945826031157612",
+    "title": "Team Bots in NuboBot per collaborare in chat condivisa con permessi granulari",
+    "author": "NuboBot (@siteglade)",
+    "screen_name": "siteglade",
+    "category": "🛠️ Strumenti & App",
+    "summary": "NuboBot introduce i Team Bots, permettendo di invitare colleghi in una chat condivisa per lavorare insieme sullo stesso bot. L'utente mantiene il controllo dei permessi su computer cloud, computer locale, MCP, workspace e profili browser.",
+    "points": [
+      "Chat condivisa per collaborare con il team all'interno dello stesso bot",
+      "Controllo dei permessi di accesso al computer cloud e al computer locale",
+      "Gestione degli accessi a MCP, strumenti collegati, bot e workspace",
+      "Regolazione dell'accesso a profili browser e password"
+    ],
+    "use_case": "Utile per team che vogliono condividere un bot e i relativi strumenti mantenendo il controllo sugli accessi a risorse locali e dati sensibili.",
+    "tags": [
+      "#nubobot",
+      "#teambots",
+      "#ai",
+      "#collaborazione",
+      "#mcp"
+    ],
+    "url": "https://x.com/siteglade/status/2136945826031157612",
+    "date": "26 Dic 2026",
+    "timestamp": 1798322562,
+    "text": "Introducing Team Bots in NuboBot.\n\nYou can now invite teammates into your bot and work together in one shared chat.\n\nYou control the permissions for what others can access:\n→ Its cloud computer\n→ Your own computer\n→ Your connected MCPs and tools\n→ The bot and workspace\n-> Acess to Browser profiles and passwords\n\nTry it out now ↓",
+    "status": "analyzed"
+  },
+  {
     "id": "2136902780065624082",
     "title": "Disponibile il report State of Obsidian 2026 con dati degli utenti",
     "author": "Obsidian (@obsdmd)",
