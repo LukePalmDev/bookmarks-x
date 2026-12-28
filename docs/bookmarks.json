@@ -1,5 +1,31 @@
 [
   {
+    "id": "2137347567407222803",
+    "title": "iMessage come hub per agenti AI personali e lavorativi",
+    "author": "Ryan Zhu (@ryanzhuuuu)",
+    "screen_name": "ryanzhuuuu",
+    "category": "🤖 Agenti & Coding AI",
+    "summary": "L'autore utilizza iMessage come interfaccia centrale per orchestrare diversi agenti AI specializzati in attività personali e lavorative. Indica inoltre @PhotonHQ come piattaforma per costruire flussi simili.",
+    "points": [
+      "iMessage funge da interfaccia unica per interagire con più agenti.",
+      "Attività personali gestite da @interaction (email), @instinct (vita quotidiana) e @wajo_ai (chiamate a ristoranti e hotel).",
+      "Lavoro quotidiano, design API e manuale aziendale affidati a @OpenAI dots e @capydotai.",
+      "Segnala @PhotonHQ per creare i propri agenti su iMessage."
+    ],
+    "use_case": "Utile per chi cerca esempi pratici di orchestrazione di agenti AI tramite app di messaggistica.",
+    "tags": [
+      "#agenti",
+      "#imessage",
+      "#ai",
+      "#automazione"
+    ],
+    "url": "https://x.com/ryanzhuuuu/status/2137347567407222803",
+    "date": "28 Dic 2026",
+    "timestamp": 1798418344,
+    "text": "imessage is my new codex.\n\n> @interaction handles my emails\n> @instinct manages my daily life\n> @wajo_ai calls restaurants and hotels for me\n> @OpenAI dots handles my day-to-day work\n> @capydotai captains for everything from api design to our company handbook\n\nbuild your own on @PhotonHQ",
+    "status": "analyzed"
+  },
+  {
     "id": "2136945826031157612",
     "title": "Team Bots in NuboBot per collaborare in chat condivisa con permessi granulari",
     "author": "NuboBot (@siteglade)",
